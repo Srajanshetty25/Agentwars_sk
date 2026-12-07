@@ -1,7 +1,7 @@
 {
-  "timestamp_utc": "2026-12-07T07:43:33.748688+00:00",
-  "elapsed_seconds": 600.21,
-  "selected_threshold": 22.0,
+  "timestamp_utc": "2026-12-07T08:08:14.129446+00:00",
+  "elapsed_seconds": 183.38,
+  "selected_threshold": 35.0,
   "selected_config": {
     "name": "experimental_phase12",
     "version": "phase12-exp-v1",
@@ -13,7 +13,7 @@
     "enable_adaptive_phases": true,
     "enable_tactical_search": true,
     "allow_obstacle_clearing": false,
-    "clutch_intervention_threshold": 22.0,
+    "clutch_intervention_threshold": 35.0,
     "opening_override_threshold": 16.0,
     "endgame_reach_threshold": 16,
     "territory_deficit_trigger": -7,
@@ -47,76 +47,112 @@
     "12.0": {
       "matches": 24,
       "wdl": [
-        17,
-        1,
+        16,
+        2,
         6
       ],
-      "overall_wr": 70.83,
-      "decisive_wr": 73.91,
-      "draw_rate": 4.17,
+      "overall_wr": 66.67,
+      "decisive_wr": 72.73,
+      "draw_rate": 8.33,
       "wilson_ci_95": [
-        50.83,
-        85.09
+        46.71,
+        82.03
       ],
       "bootstrap_ci_95": [
-        54.17,
-        87.5
+        45.83,
+        83.33
       ],
       "invalid_actions": 0,
       "timeouts": 0,
       "latency_ms": {
-        "mean": 20.189,
-        "median": 22.409,
-        "p95": 36.608,
-        "max": 48.354
+        "mean": 17.237,
+        "median": 17.009,
+        "p95": 33.482,
+        "max": 41.407
       },
       "per_opponent_wdl": {
         "greedy": [
-          3,
-          0,
-          3
-        ],
-        "territorial": [
-          4,
-          1,
-          1
-        ],
-        "aggressive": [
           4,
           0,
           2
         ],
-        "bomb_focused": [
-          6,
+        "territorial": [
+          3,
+          1,
+          2
+        ],
+        "aggressive": [
+          5,
           0,
-          0
+          1
+        ],
+        "bomb_focused": [
+          4,
+          1,
+          1
         ]
       },
       "per_opponent_wr": {
-        "greedy": 50.0,
-        "territorial": 66.67,
-        "aggressive": 66.67,
-        "bomb_focused": 100.0
+        "greedy": 66.67,
+        "territorial": 50.0,
+        "aggressive": 83.33,
+        "bomb_focused": 66.67
       },
       "telemetry": {
-        "total_turns": 563,
-        "clutch_trigger_turns": 185,
-        "clutch_override_turns": 29,
-        "clutch_override_pct": 5.15,
-        "matches_with_clutch": 16,
-        "matches_clutch_won": 11,
+        "total_turns": 546,
+        "clutch_trigger_turns": 162,
+        "clutch_override_turns": 19,
+        "clutch_override_pct": 3.48,
+        "matches_with_clutch": 13,
+        "matches_clutch_won": 10,
         "matches_clutch_drawn": 1,
-        "matches_clutch_lost": 4,
-        "clutch_match_win_rate": 68.75,
+        "matches_clutch_lost": 2,
+        "clutch_match_win_rate": 76.92,
         "post_clutch_survival_rate": 100.0,
-        "opening_override_turns": 20,
+        "opening_override_turns": 17,
         "strategic_bomb_turns": 10,
         "phase_counts": {
-          "OPENING": 184,
-          "MIDGAME": 328,
-          "ENDGAME": 27
+          "OPENING": 186,
+          "MIDGAME": 299,
+          "ENDGAME": 38
         },
         "successful_clutch_examples": [
+          {
+            "opponent": "greedy",
+            "seed": 1010001,
+            "seat": "A",
+            "winner": "A",
+            "reason": "B_no_moves",
+            "turns": 24,
+            "turn": 7,
+            "category": "OPPONENT_TRAPPING_CLUTCH",
+            "triggers": [
+              "TERRAIN_OPENING_BOMB",
+              "TACTICAL_FORCE"
+            ],
+            "champ_act": "MOVE:SE",
+            "clutch_act": "BOMB:3",
+            "benefit_delta": 25.73,
+            "terr_before": 18
+          },
+          {
+            "opponent": "greedy",
+            "seed": 1010001,
+            "seat": "B",
+            "winner": "B",
+            "reason": "A_no_moves",
+            "turns": 36,
+            "turn": 7,
+            "category": "OPPONENT_TRAPPING_CLUTCH",
+            "triggers": [
+              "TACTICAL_FORCE",
+              "SINGLE_MOVE_SWING"
+            ],
+            "champ_act": "MOVE:SW",
+            "clutch_act": "BOMB:3",
+            "benefit_delta": 87.75,
+            "terr_before": 24
+          },
           {
             "opponent": "greedy",
             "seed": 1010002,
@@ -174,98 +210,25 @@
             "clutch_act": "MOVE:S",
             "benefit_delta": 29.94,
             "terr_before": -8
-          },
-          {
-            "opponent": "territorial",
-            "seed": 1010002,
-            "seat": "A",
-            "winner": "A",
-            "reason": "B_no_moves",
-            "turns": 27,
-            "turn": 25,
-            "category": "TERRAIN_CLEARING_CLUTCH",
-            "triggers": [
-              "OPPONENT_NEARLY_TRAPPED",
-              "TERRAIN_OPENING_BOMB",
-              "TACTICAL_FORCE",
-              "SIGNIFICANT_TERRITORY_DEFICIT_WITH_LEVER",
-              "SINGLE_MOVE_SWING"
-            ],
-            "champ_act": "MOVE:SW",
-            "clutch_act": "BOMB:3",
-            "benefit_delta": 163.67,
-            "terr_before": -9
-          },
-          {
-            "opponent": "aggressive",
-            "seed": 1010001,
-            "seat": "A",
-            "winner": "A",
-            "reason": "B_no_moves",
-            "turns": 19,
-            "turn": 8,
-            "category": "TERRAIN_CLEARING_CLUTCH",
-            "triggers": [
-              "TERRAIN_OPENING_BOMB",
-              "SINGLE_MOVE_SWING"
-            ],
-            "champ_act": "MOVE:NE",
-            "clutch_act": "MOVE:N",
-            "benefit_delta": 49.21,
-            "terr_before": 7
           }
         ],
         "failed_clutch_examples": [
           {
             "opponent": "greedy",
-            "seed": 1010001,
+            "seed": 1010002,
             "seat": "A",
             "winner": "B",
-            "reason": "A_no_moves",
-            "turns": 30,
-            "turn": 10,
+            "reason": "A_eliminated_by_blast",
+            "turns": 22,
+            "turn": 12,
             "category": "OPPONENT_TRAPPING_CLUTCH",
             "triggers": [
               "TACTICAL_FORCE",
               "SINGLE_MOVE_SWING"
             ],
-            "champ_act": "MOVE:S",
-            "clutch_act": "BOMB:5",
-            "benefit_delta": 134.85,
-            "terr_before": 12
-          },
-          {
-            "opponent": "greedy",
-            "seed": 1010001,
-            "seat": "B",
-            "winner": "A",
-            "reason": "B_no_moves",
-            "turns": 26,
-            "turn": 7,
-            "category": "OPPONENT_TRAPPING_CLUTCH",
-            "triggers": [
-              "TACTICAL_FORCE"
-            ],
-            "champ_act": "MOVE:SW",
-            "clutch_act": "BOMB:3",
-            "benefit_delta": 22.53,
-            "terr_before": 16
-          },
-          {
-            "opponent": "greedy",
-            "seed": 1010002,
-            "seat": "A",
-            "winner": "B",
-            "reason": "A_no_moves",
-            "turns": 30,
-            "turn": 14,
-            "category": "DEFENSIVE_SURVIVAL",
-            "triggers": [
-              "TACTICAL_FORCE"
-            ],
-            "champ_act": "MOVE:SE",
-            "clutch_act": "MOVE:S",
-            "benefit_delta": 18.67,
+            "champ_act": "MOVE:NW",
+            "clutch_act": "MOVE:N",
+            "benefit_delta": 166.59,
             "terr_before": 13
           },
           {
@@ -274,17 +237,16 @@
             "seat": "A",
             "winner": "B",
             "reason": "A_no_moves",
-            "turns": 29,
-            "turn": 10,
+            "turns": 32,
+            "turn": 11,
             "category": "TERRAIN_CLEARING_CLUTCH",
             "triggers": [
-              "TERRAIN_OPENING_BOMB",
-              "SINGLE_MOVE_SWING"
+              "TERRAIN_OPENING_BOMB"
             ],
             "champ_act": "MOVE:NW",
             "clutch_act": "BOMB:4",
-            "benefit_delta": 42.01,
-            "terr_before": 18
+            "benefit_delta": 20.21,
+            "terr_before": 28
           }
         ]
       }
@@ -292,206 +254,192 @@
     "22.0": {
       "matches": 24,
       "wdl": [
-        14,
-        1,
-        9
+        19,
+        3,
+        2
       ],
-      "overall_wr": 58.33,
-      "decisive_wr": 60.87,
-      "draw_rate": 4.17,
+      "overall_wr": 79.17,
+      "decisive_wr": 90.48,
+      "draw_rate": 12.5,
       "wilson_ci_95": [
-        38.83,
-        75.53
+        59.53,
+        90.76
       ],
       "bootstrap_ci_95": [
-        41.67,
-        79.17
+        62.5,
+        95.83
       ],
       "invalid_actions": 0,
       "timeouts": 0,
       "latency_ms": {
-        "mean": 21.42,
-        "median": 23.132,
-        "p95": 37.124,
-        "max": 49.824
+        "mean": 18.223,
+        "median": 19.11,
+        "p95": 33.66,
+        "max": 43.825
       },
       "per_opponent_wdl": {
         "greedy": [
-          3,
+          5,
           0,
-          3
+          1
         ],
         "territorial": [
-          2,
-          0,
-          4
+          4,
+          1,
+          1
         ],
         "aggressive": [
-          4,
+          6,
           0,
-          2
+          0
         ],
         "bomb_focused": [
-          5,
-          1,
+          4,
+          2,
           0
         ]
       },
       "per_opponent_wr": {
-        "greedy": 50.0,
-        "territorial": 33.33,
-        "aggressive": 66.67,
-        "bomb_focused": 83.33
+        "greedy": 83.33,
+        "territorial": 66.67,
+        "aggressive": 100.0,
+        "bomb_focused": 66.67
       },
       "telemetry": {
-        "total_turns": 561,
+        "total_turns": 557,
         "clutch_trigger_turns": 156,
-        "clutch_override_turns": 11,
-        "clutch_override_pct": 1.96,
-        "matches_with_clutch": 9,
-        "matches_clutch_won": 6,
+        "clutch_override_turns": 17,
+        "clutch_override_pct": 3.05,
+        "matches_with_clutch": 15,
+        "matches_clutch_won": 13,
         "matches_clutch_drawn": 1,
-        "matches_clutch_lost": 2,
-        "clutch_match_win_rate": 66.67,
+        "matches_clutch_lost": 1,
+        "clutch_match_win_rate": 86.67,
         "post_clutch_survival_rate": 100.0,
-        "opening_override_turns": 24,
-        "strategic_bomb_turns": 4,
+        "opening_override_turns": 20,
+        "strategic_bomb_turns": 10,
         "phase_counts": {
-          "OPENING": 188,
-          "MIDGAME": 316,
-          "ENDGAME": 33
+          "OPENING": 185,
+          "MIDGAME": 330,
+          "ENDGAME": 19
         },
         "successful_clutch_examples": [
           {
-            "opponent": "territorial",
-            "seed": 1010003,
-            "seat": "A",
-            "winner": "A",
-            "reason": "B_no_moves",
-            "turns": 21,
-            "turn": 12,
-            "category": "TERRAIN_CLEARING_CLUTCH",
-            "triggers": [
-              "TERRAIN_OPENING_BOMB",
-              "SINGLE_MOVE_SWING"
-            ],
-            "champ_act": "MOVE:NE",
-            "clutch_act": "BOMB:3",
-            "benefit_delta": 69.07,
-            "terr_before": 10
-          },
-          {
-            "opponent": "aggressive",
+            "opponent": "greedy",
             "seed": 1010001,
             "seat": "B",
             "winner": "B",
             "reason": "A_no_moves",
-            "turns": 24,
-            "turn": 8,
-            "category": "DEFENSIVE_SURVIVAL",
-            "triggers": [
-              "TERRAIN_OPENING_BOMB",
-              "SINGLE_MOVE_SWING"
-            ],
-            "champ_act": "MOVE:NW",
-            "clutch_act": "MOVE:SW",
-            "benefit_delta": 62.79,
-            "terr_before": 4
-          },
-          {
-            "opponent": "aggressive",
-            "seed": 1010002,
-            "seat": "B",
-            "winner": "B",
-            "reason": "A_no_moves",
-            "turns": 27,
-            "turn": 21,
+            "turns": 36,
+            "turn": 7,
             "category": "OPPONENT_TRAPPING_CLUTCH",
             "triggers": [
               "TACTICAL_FORCE",
               "SINGLE_MOVE_SWING"
             ],
-            "champ_act": "BOMB:3",
-            "clutch_act": "MOVE:E",
-            "benefit_delta": 59.48,
-            "terr_before": 4
+            "champ_act": "MOVE:SW",
+            "clutch_act": "BOMB:3",
+            "benefit_delta": 87.75,
+            "terr_before": 24
           },
           {
-            "opponent": "bomb_focused",
+            "opponent": "greedy",
+            "seed": 1010002,
+            "seat": "A",
+            "winner": "A",
+            "reason": "B_no_moves",
+            "turns": 28,
+            "turn": 27,
+            "category": "EMERGENCY_ESCAPE",
+            "triggers": [
+              "NEARLY_TRAPPED",
+              "OPPONENT_NEARLY_TRAPPED",
+              "LIMITED_SAFE_MOVES",
+              "TACTICAL_FORCE",
+              "SINGLE_MOVE_SWING"
+            ],
+            "champ_act": "MOVE:SW",
+            "clutch_act": "BOMB:5",
+            "benefit_delta": 487.12,
+            "terr_before": -2
+          },
+          {
+            "opponent": "greedy",
+            "seed": 1010002,
+            "seat": "B",
+            "winner": "B",
+            "reason": "A_no_moves",
+            "turns": 23,
+            "turn": 22,
+            "category": "EMERGENCY_ESCAPE",
+            "triggers": [
+              "NEARLY_TRAPPED",
+              "OPPONENT_NEARLY_TRAPPED",
+              "LIMITED_SAFE_MOVES",
+              "TACTICAL_FORCE",
+              "OPPONENT_MISTAKE",
+              "SINGLE_MOVE_SWING"
+            ],
+            "champ_act": "MOVE:W",
+            "clutch_act": "BOMB:5",
+            "benefit_delta": 85.0,
+            "terr_before": 15
+          },
+          {
+            "opponent": "territorial",
+            "seed": 1010001,
+            "seat": "A",
+            "winner": "A",
+            "reason": "B_no_moves",
+            "turns": 28,
+            "turn": 9,
+            "category": "OPPONENT_TRAPPING_CLUTCH",
+            "triggers": [
+              "OPPONENT_NEARLY_TRAPPED",
+              "TACTICAL_FORCE"
+            ],
+            "champ_act": "MOVE:SE",
+            "clutch_act": "MOVE:W",
+            "benefit_delta": 29.87,
+            "terr_before": 14
+          },
+          {
+            "opponent": "territorial",
             "seed": 1010001,
             "seat": "B",
             "winner": "B",
             "reason": "A_no_moves",
-            "turns": 28,
-            "turn": 7,
-            "category": "OPPONENT_TRAPPING_CLUTCH",
-            "triggers": [
-              "OPPONENT_NEARLY_TRAPPED",
-              "LIMITED_SAFE_MOVES",
-              "OPPONENT_MISTAKE",
-              "SINGLE_MOVE_SWING"
-            ],
-            "champ_act": "MOVE:E",
-            "clutch_act": "MOVE:SE",
-            "benefit_delta": 1095.16,
-            "terr_before": 9
-          },
-          {
-            "opponent": "bomb_focused",
-            "seed": 1010003,
-            "seat": "A",
-            "winner": "A",
-            "reason": "B_no_moves",
-            "turns": 16,
-            "turn": 12,
+            "turns": 24,
+            "turn": 22,
             "category": "DEFENSIVE_SURVIVAL",
             "triggers": [
-              "TERRAIN_OPENING_BOMB",
-              "SINGLE_MOVE_SWING"
+              "OPPONENT_NEARLY_TRAPPED",
+              "SIGNIFICANT_TERRITORY_DEFICIT_WITH_LEVER"
             ],
-            "champ_act": "MOVE:SE",
-            "clutch_act": "MOVE:E",
-            "benefit_delta": 38.58,
-            "terr_before": 23
+            "champ_act": "MOVE:E",
+            "clutch_act": "MOVE:S",
+            "benefit_delta": 29.94,
+            "terr_before": -8
           }
         ],
         "failed_clutch_examples": [
           {
             "opponent": "greedy",
-            "seed": 1010002,
+            "seed": 1010001,
             "seat": "A",
             "winner": "B",
             "reason": "A_no_moves",
             "turns": 30,
-            "turn": 14,
+            "turn": 10,
             "category": "OPPONENT_TRAPPING_CLUTCH",
             "triggers": [
               "TACTICAL_FORCE",
-              "SIGNIFICANT_TERRITORY_DEFICIT_WITH_LEVER",
               "SINGLE_MOVE_SWING"
             ],
-            "champ_act": "MOVE:S",
-            "clutch_act": "BOMB:3",
-            "benefit_delta": 214.11,
-            "terr_before": -16
-          },
-          {
-            "opponent": "aggressive",
-            "seed": 1010003,
-            "seat": "B",
-            "winner": "A",
-            "reason": "B_no_moves",
-            "turns": 24,
-            "turn": 17,
-            "category": "EMERGENCY_ESCAPE",
-            "triggers": [
-              "NEARLY_TRAPPED",
-              "SINGLE_MOVE_SWING"
-            ],
-            "champ_act": "MOVE:S",
-            "clutch_act": "MOVE:E",
-            "benefit_delta": 1719.21,
-            "terr_before": -31
+            "champ_act": "MOVE:SE",
+            "clutch_act": "BOMB:5",
+            "benefit_delta": 66.21,
+            "terr_before": 12
           }
         ]
       }
@@ -500,12 +448,12 @@
       "matches": 24,
       "wdl": [
         16,
-        1,
-        7
+        4,
+        4
       ],
       "overall_wr": 66.67,
-      "decisive_wr": 69.57,
-      "draw_rate": 4.17,
+      "decisive_wr": 80.0,
+      "draw_rate": 16.67,
       "wilson_ci_95": [
         46.71,
         82.03
@@ -517,65 +465,83 @@
       "invalid_actions": 0,
       "timeouts": 0,
       "latency_ms": {
-        "mean": 20.546,
-        "median": 22.835,
-        "p95": 37.677,
-        "max": 47.951
+        "mean": 19.226,
+        "median": 20.804,
+        "p95": 34.899,
+        "max": 44.179
       },
       "per_opponent_wdl": {
         "greedy": [
-          4,
-          0,
-          2
-        ],
-        "territorial": [
-          4,
-          0,
-          2
-        ],
-        "aggressive": [
           5,
           0,
           1
         ],
+        "territorial": [
+          2,
+          2,
+          2
+        ],
+        "aggressive": [
+          6,
+          0,
+          0
+        ],
         "bomb_focused": [
           3,
-          1,
-          2
+          2,
+          1
         ]
       },
       "per_opponent_wr": {
-        "greedy": 66.67,
-        "territorial": 66.67,
-        "aggressive": 83.33,
+        "greedy": 83.33,
+        "territorial": 33.33,
+        "aggressive": 100.0,
         "bomb_focused": 50.0
       },
       "telemetry": {
-        "total_turns": 552,
-        "clutch_trigger_turns": 179,
-        "clutch_override_turns": 18,
-        "clutch_override_pct": 3.26,
-        "matches_with_clutch": 12,
-        "matches_clutch_won": 8,
-        "matches_clutch_drawn": 0,
-        "matches_clutch_lost": 4,
-        "clutch_match_win_rate": 66.67,
+        "total_turns": 503,
+        "clutch_trigger_turns": 151,
+        "clutch_override_turns": 11,
+        "clutch_override_pct": 2.19,
+        "matches_with_clutch": 8,
+        "matches_clutch_won": 6,
+        "matches_clutch_drawn": 1,
+        "matches_clutch_lost": 1,
+        "clutch_match_win_rate": 75.0,
         "post_clutch_survival_rate": 100.0,
-        "opening_override_turns": 17,
-        "strategic_bomb_turns": 10,
+        "opening_override_turns": 15,
+        "strategic_bomb_turns": 7,
         "phase_counts": {
           "OPENING": 186,
-          "MIDGAME": 323,
-          "ENDGAME": 19
+          "MIDGAME": 285,
+          "ENDGAME": 8
         },
         "successful_clutch_examples": [
+          {
+            "opponent": "greedy",
+            "seed": 1010001,
+            "seat": "B",
+            "winner": "B",
+            "reason": "A_no_moves",
+            "turns": 36,
+            "turn": 7,
+            "category": "OPPONENT_TRAPPING_CLUTCH",
+            "triggers": [
+              "TACTICAL_FORCE",
+              "SINGLE_MOVE_SWING"
+            ],
+            "champ_act": "MOVE:SW",
+            "clutch_act": "BOMB:3",
+            "benefit_delta": 87.75,
+            "terr_before": 24
+          },
           {
             "opponent": "greedy",
             "seed": 1010002,
             "seat": "A",
             "winner": "A",
             "reason": "B_no_moves",
-            "turns": 24,
+            "turns": 25,
             "turn": 14,
             "category": "OPPONENT_TRAPPING_CLUTCH",
             "triggers": [
@@ -584,7 +550,7 @@
             ],
             "champ_act": "MOVE:NW",
             "clutch_act": "MOVE:N",
-            "benefit_delta": 38.67,
+            "benefit_delta": 63.28,
             "terr_before": 11
           },
           {
@@ -611,31 +577,33 @@
           },
           {
             "opponent": "territorial",
-            "seed": 1010001,
+            "seed": 1010002,
             "seat": "A",
             "winner": "A",
             "reason": "B_no_moves",
-            "turns": 21,
-            "turn": 6,
-            "category": "OPPONENT_TRAPPING_CLUTCH",
+            "turns": 27,
+            "turn": 25,
+            "category": "TERRAIN_CLEARING_CLUTCH",
             "triggers": [
               "OPPONENT_NEARLY_TRAPPED",
+              "TERRAIN_OPENING_BOMB",
               "TACTICAL_FORCE",
+              "SIGNIFICANT_TERRITORY_DEFICIT_WITH_LEVER",
               "SINGLE_MOVE_SWING"
             ],
-            "champ_act": "MOVE:SE",
-            "clutch_act": "MOVE:W",
-            "benefit_delta": 59.63,
-            "terr_before": 4
+            "champ_act": "MOVE:SW",
+            "clutch_act": "BOMB:3",
+            "benefit_delta": 163.67,
+            "terr_before": -9
           },
           {
-            "opponent": "territorial",
-            "seed": 1010003,
-            "seat": "A",
-            "winner": "A",
-            "reason": "B_no_moves",
+            "opponent": "aggressive",
+            "seed": 1010001,
+            "seat": "B",
+            "winner": "B",
+            "reason": "A_no_moves",
             "turns": 21,
-            "turn": 12,
+            "turn": 10,
             "category": "TERRAIN_CLEARING_CLUTCH",
             "triggers": [
               "TERRAIN_OPENING_BOMB",
@@ -643,86 +611,11 @@
             ],
             "champ_act": "MOVE:NE",
             "clutch_act": "BOMB:3",
-            "benefit_delta": 69.07,
-            "terr_before": 10
-          },
-          {
-            "opponent": "territorial",
-            "seed": 1010003,
-            "seat": "B",
-            "winner": "B",
-            "reason": "A_no_moves",
-            "turns": 27,
-            "turn": 20,
-            "category": "EMERGENCY_ESCAPE",
-            "triggers": [
-              "NEARLY_TRAPPED",
-              "TERRAIN_OPENING_BOMB",
-              "LIMITED_SAFE_MOVES",
-              "SIGNIFICANT_TERRITORY_DEFICIT_WITH_LEVER",
-              "SINGLE_MOVE_SWING"
-            ],
-            "champ_act": "MOVE:W",
-            "clutch_act": "BOMB:5",
-            "benefit_delta": 204.66,
-            "terr_before": -9
+            "benefit_delta": 131.49,
+            "terr_before": 11
           }
         ],
         "failed_clutch_examples": [
-          {
-            "opponent": "greedy",
-            "seed": 1010003,
-            "seat": "A",
-            "winner": "B",
-            "reason": "A_no_moves",
-            "turns": 26,
-            "turn": 11,
-            "category": "DEFENSIVE_SURVIVAL",
-            "triggers": [
-              "TACTICAL_FORCE",
-              "SINGLE_MOVE_SWING"
-            ],
-            "champ_act": "MOVE:W",
-            "clutch_act": "MOVE:NW",
-            "benefit_delta": 85.21,
-            "terr_before": 2
-          },
-          {
-            "opponent": "territorial",
-            "seed": 1010002,
-            "seat": "B",
-            "winner": "A",
-            "reason": "B_no_moves",
-            "turns": 31,
-            "turn": 12,
-            "category": "TERRAIN_CLEARING_CLUTCH",
-            "triggers": [
-              "TERRAIN_OPENING_BOMB",
-              "SINGLE_MOVE_SWING"
-            ],
-            "champ_act": "MOVE:SW",
-            "clutch_act": "BOMB:4",
-            "benefit_delta": 40.58,
-            "terr_before": -4
-          },
-          {
-            "opponent": "aggressive",
-            "seed": 1010001,
-            "seat": "B",
-            "winner": "A",
-            "reason": "B_no_moves",
-            "turns": 31,
-            "turn": 8,
-            "category": "DEFENSIVE_SURVIVAL",
-            "triggers": [
-              "TERRAIN_OPENING_BOMB",
-              "SINGLE_MOVE_SWING"
-            ],
-            "champ_act": "MOVE:NW",
-            "clutch_act": "MOVE:SW",
-            "benefit_delta": 60.8,
-            "terr_before": 4
-          },
           {
             "opponent": "bomb_focused",
             "seed": 1010001,
@@ -750,75 +643,92 @@
       "matches": 32,
       "wdl": [
         19,
-        2,
-        11
+        3,
+        10
       ],
       "overall_wr": 59.38,
-      "decisive_wr": 63.33,
-      "draw_rate": 6.25,
+      "decisive_wr": 65.52,
+      "draw_rate": 9.38,
       "wilson_ci_95": [
         42.26,
         74.48
       ],
       "bootstrap_ci_95": [
         43.75,
-        75.0
+        78.12
       ],
       "invalid_actions": 0,
       "timeouts": 0,
       "latency_ms": {
-        "mean": 17.827,
-        "median": 18.387,
-        "p95": 34.178,
-        "max": 51.975
+        "mean": 17.258,
+        "median": 17.293,
+        "p95": 33.714,
+        "max": 41.82
       },
       "per_opponent_wdl": {
         "greedy": [
-          3,
-          0,
-          5
-        ],
-        "territorial": [
           5,
           1,
           2
         ],
+        "territorial": [
+          4,
+          0,
+          4
+        ],
         "aggressive": [
           6,
-          1,
-          1
+          2,
+          0
         ],
         "bomb_focused": [
-          5,
+          4,
           0,
-          3
+          4
         ]
       },
       "per_opponent_wr": {
-        "greedy": 37.5,
-        "territorial": 62.5,
+        "greedy": 62.5,
+        "territorial": 50.0,
         "aggressive": 75.0,
-        "bomb_focused": 62.5
+        "bomb_focused": 50.0
       },
       "telemetry": {
-        "total_turns": 768,
-        "clutch_trigger_turns": 235,
-        "clutch_override_turns": 30,
-        "clutch_override_pct": 3.91,
-        "matches_with_clutch": 19,
+        "total_turns": 765,
+        "clutch_trigger_turns": 249,
+        "clutch_override_turns": 27,
+        "clutch_override_pct": 3.53,
+        "matches_with_clutch": 18,
         "matches_clutch_won": 10,
         "matches_clutch_drawn": 1,
-        "matches_clutch_lost": 8,
-        "clutch_match_win_rate": 52.63,
+        "matches_clutch_lost": 7,
+        "clutch_match_win_rate": 55.56,
         "post_clutch_survival_rate": 100.0,
-        "opening_override_turns": 38,
-        "strategic_bomb_turns": 16,
+        "opening_override_turns": 30,
+        "strategic_bomb_turns": 15,
         "phase_counts": {
           "OPENING": 253,
-          "MIDGAME": 430,
-          "ENDGAME": 53
+          "MIDGAME": 408,
+          "ENDGAME": 72
         },
         "successful_clutch_examples": [
+          {
+            "opponent": "greedy",
+            "seed": 1020002,
+            "seat": "A",
+            "winner": "A",
+            "reason": "B_no_moves",
+            "turns": 19,
+            "turn": 14,
+            "category": "DEFENSIVE_SURVIVAL",
+            "triggers": [
+              "TERRAIN_OPENING_BOMB"
+            ],
+            "champ_act": "MOVE:NE",
+            "clutch_act": "MOVE:E",
+            "benefit_delta": 28.05,
+            "terr_before": -1
+          },
           {
             "opponent": "greedy",
             "seed": 1020002,
@@ -835,6 +745,23 @@
             "clutch_act": "MOVE:S",
             "benefit_delta": 16.19,
             "terr_before": 53
+          },
+          {
+            "opponent": "greedy",
+            "seed": 1020003,
+            "seat": "B",
+            "winner": "B",
+            "reason": "A_no_moves",
+            "turns": 26,
+            "turn": 14,
+            "category": "TERRAIN_CLEARING_CLUTCH",
+            "triggers": [
+              "TERRAIN_OPENING_BOMB"
+            ],
+            "champ_act": "MOVE:SE",
+            "clutch_act": "MOVE:N",
+            "benefit_delta": 15.4,
+            "terr_before": 13
           },
           {
             "opponent": "greedy",
@@ -873,40 +800,6 @@
             "clutch_act": "MOVE:N",
             "benefit_delta": 567.64,
             "terr_before": -9
-          },
-          {
-            "opponent": "territorial",
-            "seed": 1020001,
-            "seat": "B",
-            "winner": "B",
-            "reason": "A_no_moves",
-            "turns": 15,
-            "turn": 7,
-            "category": "TERRAIN_CLEARING_CLUTCH",
-            "triggers": [
-              "TERRAIN_OPENING_BOMB"
-            ],
-            "champ_act": "MOVE:NW",
-            "clutch_act": "BOMB:4",
-            "benefit_delta": 22.7,
-            "terr_before": 4
-          },
-          {
-            "opponent": "territorial",
-            "seed": 1020002,
-            "seat": "B",
-            "winner": "B",
-            "reason": "A_no_moves",
-            "turns": 24,
-            "turn": 7,
-            "category": "TERRAIN_CLEARING_CLUTCH",
-            "triggers": [
-              "TERRAIN_OPENING_BOMB"
-            ],
-            "champ_act": "MOVE:NW",
-            "clutch_act": "BOMB:4",
-            "benefit_delta": 21.19,
-            "terr_before": 5
           }
         ],
         "failed_clutch_examples": [
@@ -929,42 +822,6 @@
           },
           {
             "opponent": "greedy",
-            "seed": 1020002,
-            "seat": "A",
-            "winner": "B",
-            "reason": "A_no_moves",
-            "turns": 26,
-            "turn": 18,
-            "category": "TERRAIN_CLEARING_CLUTCH",
-            "triggers": [
-              "TERRAIN_OPENING_BOMB",
-              "SINGLE_MOVE_SWING"
-            ],
-            "champ_act": "MOVE:NW",
-            "clutch_act": "MOVE:SW",
-            "benefit_delta": 156.13,
-            "terr_before": 10
-          },
-          {
-            "opponent": "greedy",
-            "seed": 1020003,
-            "seat": "A",
-            "winner": "B",
-            "reason": "A_no_moves",
-            "turns": 25,
-            "turn": 10,
-            "category": "OPPONENT_TRAPPING_CLUTCH",
-            "triggers": [
-              "TACTICAL_FORCE",
-              "SINGLE_MOVE_SWING"
-            ],
-            "champ_act": "MOVE:S",
-            "clutch_act": "BOMB:5",
-            "benefit_delta": 141.69,
-            "terr_before": 12
-          },
-          {
-            "opponent": "greedy",
             "seed": 1020004,
             "seat": "B",
             "winner": "A",
@@ -982,11 +839,47 @@
           },
           {
             "opponent": "territorial",
+            "seed": 1020002,
+            "seat": "A",
+            "winner": "B",
+            "reason": "A_no_moves",
+            "turns": 28,
+            "turn": 8,
+            "category": "EMERGENCY_ESCAPE",
+            "triggers": [
+              "NEARLY_TRAPPED",
+              "SINGLE_MOVE_SWING"
+            ],
+            "champ_act": "MOVE:NE",
+            "clutch_act": "MOVE:NW",
+            "benefit_delta": 103.12,
+            "terr_before": -25
+          },
+          {
+            "opponent": "territorial",
+            "seed": 1020003,
+            "seat": "A",
+            "winner": "B",
+            "reason": "A_no_moves",
+            "turns": 34,
+            "turn": 9,
+            "category": "TERRAIN_CLEARING_CLUTCH",
+            "triggers": [
+              "TERRAIN_OPENING_BOMB",
+              "SINGLE_MOVE_SWING"
+            ],
+            "champ_act": "MOVE:NE",
+            "clutch_act": "BOMB:4",
+            "benefit_delta": 88.27,
+            "terr_before": 5
+          },
+          {
+            "opponent": "territorial",
             "seed": 1020004,
             "seat": "A",
             "winner": "B",
             "reason": "A_no_moves",
-            "turns": 25,
+            "turns": 27,
             "turn": 10,
             "category": "TERRAIN_CLEARING_CLUTCH",
             "triggers": [
@@ -1005,74 +898,74 @@
     "22.0": {
       "matches": 32,
       "wdl": [
-        21,
+        19,
         3,
-        8
+        10
       ],
-      "overall_wr": 65.62,
-      "decisive_wr": 72.41,
+      "overall_wr": 59.38,
+      "decisive_wr": 65.52,
       "draw_rate": 9.38,
       "wilson_ci_95": [
-        48.31,
-        79.59
+        42.26,
+        74.48
       ],
       "bootstrap_ci_95": [
-        50.0,
-        81.25
+        43.75,
+        78.12
       ],
       "invalid_actions": 0,
-      "timeouts": 1,
+      "timeouts": 0,
       "latency_ms": {
-        "mean": 584.855,
-        "median": 22.068,
-        "p95": 35.069,
-        "max": 408467.914
+        "mean": 17.188,
+        "median": 17.851,
+        "p95": 33.475,
+        "max": 46.028
       },
       "per_opponent_wdl": {
         "greedy": [
-          6,
-          1,
-          1
-        ],
-        "territorial": [
           5,
           1,
           2
         ],
-        "aggressive": [
-          4,
-          1,
-          3
-        ],
-        "bomb_focused": [
+        "territorial": [
           6,
           0,
           2
+        ],
+        "aggressive": [
+          5,
+          1,
+          2
+        ],
+        "bomb_focused": [
+          3,
+          1,
+          4
         ]
       },
       "per_opponent_wr": {
-        "greedy": 75.0,
-        "territorial": 62.5,
-        "aggressive": 50.0,
-        "bomb_focused": 75.0
+        "greedy": 62.5,
+        "territorial": 75.0,
+        "aggressive": 62.5,
+        "bomb_focused": 37.5
       },
       "telemetry": {
-        "total_turns": 754,
-        "clutch_trigger_turns": 250,
-        "clutch_override_turns": 19,
-        "clutch_override_pct": 2.52,
-        "matches_with_clutch": 14,
-        "matches_clutch_won": 10,
-        "matches_clutch_drawn": 2,
-        "matches_clutch_lost": 2,
-        "clutch_match_win_rate": 71.43,
+        "total_turns": 774,
+        "clutch_trigger_turns": 255,
+        "clutch_override_turns": 27,
+        "clutch_override_pct": 3.49,
+        "matches_with_clutch": 19,
+        "matches_clutch_won": 12,
+        "matches_clutch_drawn": 1,
+        "matches_clutch_lost": 6,
+        "clutch_match_win_rate": 63.16,
         "post_clutch_survival_rate": 100.0,
-        "opening_override_turns": 28,
-        "strategic_bomb_turns": 14,
+        "opening_override_turns": 26,
+        "strategic_bomb_turns": 17,
         "phase_counts": {
-          "OPENING": 255,
-          "MIDGAME": 412,
-          "ENDGAME": 55
+          "OPENING": 254,
+          "MIDGAME": 436,
+          "ENDGAME": 52
         },
         "successful_clutch_examples": [
           {
@@ -1118,16 +1011,18 @@
             "seat": "B",
             "winner": "B",
             "reason": "A_no_moves",
-            "turns": 24,
-            "turn": 15,
-            "category": "DEFENSIVE_SURVIVAL",
+            "turns": 29,
+            "turn": 20,
+            "category": "TERRAIN_CLEARING_CLUTCH",
             "triggers": [
-              "TERRAIN_OPENING_BOMB"
+              "TERRAIN_OPENING_BOMB",
+              "SIGNIFICANT_TERRITORY_DEFICIT_WITH_LEVER",
+              "SINGLE_MOVE_SWING"
             ],
-            "champ_act": "MOVE:SE",
-            "clutch_act": "MOVE:S",
-            "benefit_delta": 28.14,
-            "terr_before": -6
+            "champ_act": "MOVE:NE",
+            "clutch_act": "BOMB:5",
+            "benefit_delta": 337.79,
+            "terr_before": -15
           },
           {
             "opponent": "greedy",
@@ -1171,6 +1066,24 @@
         "failed_clutch_examples": [
           {
             "opponent": "greedy",
+            "seed": 1020002,
+            "seat": "B",
+            "winner": "A",
+            "reason": "B_no_moves",
+            "turns": 26,
+            "turn": 21,
+            "category": "TERRAIN_CLEARING_CLUTCH",
+            "triggers": [
+              "TERRAIN_OPENING_BOMB",
+              "SINGLE_MOVE_SWING"
+            ],
+            "champ_act": "MOVE:SE",
+            "clutch_act": "BOMB:5",
+            "benefit_delta": 222.47,
+            "terr_before": 7
+          },
+          {
+            "opponent": "greedy",
             "seed": 1020004,
             "seat": "B",
             "winner": "A",
@@ -1192,18 +1105,56 @@
             "seat": "B",
             "winner": "A",
             "reason": "B_no_moves",
-            "turns": 33,
+            "turns": 35,
             "turn": 14,
             "category": "AGGRESSIVE_COMEBACK",
             "triggers": [
+              "TERRAIN_OPENING_BOMB",
               "TACTICAL_FORCE",
               "SIGNIFICANT_TERRITORY_DEFICIT_WITH_LEVER",
               "SINGLE_MOVE_SWING"
             ],
-            "champ_act": "MOVE:NE",
-            "clutch_act": "MOVE:E",
-            "benefit_delta": 78.94,
-            "terr_before": -20
+            "champ_act": "BOMB:4",
+            "clutch_act": "MOVE:W",
+            "benefit_delta": 360.66,
+            "terr_before": -10
+          },
+          {
+            "opponent": "territorial",
+            "seed": 1020004,
+            "seat": "A",
+            "winner": "B",
+            "reason": "A_no_moves",
+            "turns": 25,
+            "turn": 10,
+            "category": "TERRAIN_CLEARING_CLUTCH",
+            "triggers": [
+              "TERRAIN_OPENING_BOMB",
+              "SIGNIFICANT_TERRITORY_DEFICIT_WITH_LEVER",
+              "SINGLE_MOVE_SWING"
+            ],
+            "champ_act": "MOVE:N",
+            "clutch_act": "BOMB:3",
+            "benefit_delta": 47.85,
+            "terr_before": -16
+          },
+          {
+            "opponent": "aggressive",
+            "seed": 1020001,
+            "seat": "B",
+            "winner": "A",
+            "reason": "B_no_moves",
+            "turns": 29,
+            "turn": 9,
+            "category": "TERRAIN_CLEARING_CLUTCH",
+            "triggers": [
+              "TERRAIN_OPENING_BOMB",
+              "SINGLE_MOVE_SWING"
+            ],
+            "champ_act": "MOVE:NW",
+            "clutch_act": "MOVE:N",
+            "benefit_delta": 140.49,
+            "terr_before": 9
           }
         ]
       }
@@ -1211,74 +1162,74 @@
     "35.0": {
       "matches": 32,
       "wdl": [
-        18,
-        2,
-        12
+        21,
+        1,
+        10
       ],
-      "overall_wr": 56.25,
-      "decisive_wr": 60.0,
-      "draw_rate": 6.25,
+      "overall_wr": 65.62,
+      "decisive_wr": 67.74,
+      "draw_rate": 3.12,
       "wilson_ci_95": [
-        39.33,
-        71.83
+        48.31,
+        79.59
       ],
       "bootstrap_ci_95": [
-        37.5,
-        75.0
+        46.88,
+        81.25
       ],
       "invalid_actions": 0,
       "timeouts": 0,
       "latency_ms": {
-        "mean": 18.757,
-        "median": 20.919,
-        "p95": 34.997,
-        "max": 46.783
+        "mean": 18.52,
+        "median": 19.888,
+        "p95": 35.051,
+        "max": 48.56
       },
       "per_opponent_wdl": {
         "greedy": [
-          4,
-          1,
-          3
-        ],
-        "territorial": [
-          3,
-          0,
-          5
-        ],
-        "aggressive": [
           6,
           0,
           2
         ],
+        "territorial": [
+          4,
+          0,
+          4
+        ],
+        "aggressive": [
+          6,
+          1,
+          1
+        ],
         "bomb_focused": [
           5,
-          1,
-          2
+          0,
+          3
         ]
       },
       "per_opponent_wr": {
-        "greedy": 50.0,
-        "territorial": 37.5,
+        "greedy": 75.0,
+        "territorial": 50.0,
         "aggressive": 75.0,
         "bomb_focused": 62.5
       },
       "telemetry": {
-        "total_turns": 764,
-        "clutch_trigger_turns": 282,
-        "clutch_override_turns": 24,
-        "clutch_override_pct": 3.14,
-        "matches_with_clutch": 18,
-        "matches_clutch_won": 11,
+        "total_turns": 745,
+        "clutch_trigger_turns": 276,
+        "clutch_override_turns": 28,
+        "clutch_override_pct": 3.76,
+        "matches_with_clutch": 20,
+        "matches_clutch_won": 14,
         "matches_clutch_drawn": 0,
-        "matches_clutch_lost": 7,
-        "clutch_match_win_rate": 61.11,
-        "post_clutch_survival_rate": 94.44,
-        "opening_override_turns": 36,
-        "strategic_bomb_turns": 14,
+        "matches_clutch_lost": 6,
+        "clutch_match_win_rate": 70.0,
+        "post_clutch_survival_rate": 95.0,
+        "opening_override_turns": 27,
+        "strategic_bomb_turns": 16,
         "phase_counts": {
-          "OPENING": 253,
-          "MIDGAME": 418,
-          "ENDGAME": 61
+          "OPENING": 254,
+          "MIDGAME": 411,
+          "ENDGAME": 49
         },
         "successful_clutch_examples": [
           {
@@ -1304,23 +1255,58 @@
           {
             "opponent": "greedy",
             "seed": 1020002,
+            "seat": "A",
+            "winner": "A",
+            "reason": "B_eliminated_by_blast",
+            "turns": 21,
+            "turn": 15,
+            "category": "DEFENSIVE_SURVIVAL",
+            "triggers": [
+              "TACTICAL_FORCE",
+              "SINGLE_MOVE_SWING"
+            ],
+            "champ_act": "MOVE:NE",
+            "clutch_act": "MOVE:E",
+            "benefit_delta": 39.82,
+            "terr_before": 0
+          },
+          {
+            "opponent": "greedy",
+            "seed": 1020003,
+            "seat": "A",
+            "winner": "A",
+            "reason": "B_no_moves",
+            "turns": 27,
+            "turn": 15,
+            "category": "DEFENSIVE_SURVIVAL",
+            "triggers": [
+              "TERRAIN_OPENING_BOMB",
+              "TACTICAL_FORCE",
+              "SINGLE_MOVE_SWING"
+            ],
+            "champ_act": "MOVE:N",
+            "clutch_act": "MOVE:S",
+            "benefit_delta": 42.97,
+            "terr_before": 4
+          },
+          {
+            "opponent": "greedy",
+            "seed": 1020003,
             "seat": "B",
             "winner": "B",
             "reason": "A_no_moves",
-            "turns": 30,
-            "turn": 15,
-            "category": "AGGRESSIVE_COMEBACK",
+            "turns": 29,
+            "turn": 20,
+            "category": "TERRAIN_CLEARING_CLUTCH",
             "triggers": [
-              "OPPONENT_NEARLY_TRAPPED",
               "TERRAIN_OPENING_BOMB",
-              "TACTICAL_FORCE",
               "SIGNIFICANT_TERRITORY_DEFICIT_WITH_LEVER",
               "SINGLE_MOVE_SWING"
             ],
             "champ_act": "MOVE:NE",
-            "clutch_act": "MOVE:NW",
-            "benefit_delta": 69.38,
-            "terr_before": -34
+            "clutch_act": "BOMB:5",
+            "benefit_delta": 337.79,
+            "terr_before": -15
           },
           {
             "opponent": "greedy",
@@ -1339,65 +1325,26 @@
             "clutch_act": "MOVE:N",
             "benefit_delta": 378.47,
             "terr_before": 8
-          },
-          {
-            "opponent": "territorial",
-            "seed": 1020001,
-            "seat": "A",
-            "winner": "A",
-            "reason": "B_no_moves",
-            "turns": 29,
-            "turn": 18,
-            "category": "EMERGENCY_ESCAPE",
-            "triggers": [
-              "TERRAIN_OPENING_BOMB",
-              "TACTICAL_FORCE",
-              "SIGNIFICANT_TERRITORY_DEFICIT_WITH_LEVER",
-              "SINGLE_MOVE_SWING"
-            ],
-            "champ_act": "MOVE:E",
-            "clutch_act": "MOVE:N",
-            "benefit_delta": 567.64,
-            "terr_before": -9
-          },
-          {
-            "opponent": "territorial",
-            "seed": 1020004,
-            "seat": "B",
-            "winner": "B",
-            "reason": "A_no_moves",
-            "turns": 20,
-            "turn": 10,
-            "category": "TERRAIN_CLEARING_CLUTCH",
-            "triggers": [
-              "TERRAIN_OPENING_BOMB",
-              "SIGNIFICANT_TERRITORY_DEFICIT_WITH_LEVER",
-              "SINGLE_MOVE_SWING"
-            ],
-            "champ_act": "MOVE:NE",
-            "clutch_act": "BOMB:3",
-            "benefit_delta": 60.08,
-            "terr_before": -26
           }
         ],
         "failed_clutch_examples": [
           {
             "opponent": "greedy",
             "seed": 1020002,
-            "seat": "A",
-            "winner": "B",
-            "reason": "A_no_moves",
-            "turns": 27,
-            "turn": 8,
-            "category": "EMERGENCY_ESCAPE",
+            "seat": "B",
+            "winner": "A",
+            "reason": "B_no_moves",
+            "turns": 26,
+            "turn": 21,
+            "category": "TERRAIN_CLEARING_CLUTCH",
             "triggers": [
-              "NEARLY_TRAPPED",
+              "TERRAIN_OPENING_BOMB",
               "SINGLE_MOVE_SWING"
             ],
-            "champ_act": "MOVE:NE",
-            "clutch_act": "MOVE:NW",
-            "benefit_delta": 103.12,
-            "terr_before": -25
+            "champ_act": "MOVE:SE",
+            "clutch_act": "BOMB:5",
+            "benefit_delta": 222.47,
+            "terr_before": 7
           },
           {
             "opponent": "greedy",
@@ -1444,7 +1391,7 @@
             "seat": "A",
             "winner": "B",
             "reason": "A_no_moves",
-            "turns": 27,
+            "turns": 28,
             "turn": 8,
             "category": "EMERGENCY_ESCAPE",
             "triggers": [
@@ -1483,39 +1430,39 @@
   "held_out_experimental_phase12": {
     "matches": 108,
     "wdl": [
-      60,
+      65,
       13,
-      35
+      30
     ],
-    "overall_wr": 55.56,
-    "decisive_wr": 63.16,
+    "overall_wr": 60.19,
+    "decisive_wr": 68.42,
     "draw_rate": 12.04,
     "wilson_ci_95": [
-      46.15,
-      64.58
+      50.76,
+      68.91
     ],
     "bootstrap_ci_95": [
-      46.3,
-      65.74
+      50.93,
+      69.44
     ],
     "invalid_actions": 0,
     "timeouts": 0,
     "latency_ms": {
-      "mean": 18.245,
-      "median": 16.22,
-      "p95": 39.133,
-      "max": 52.828
+      "mean": 18.0,
+      "median": 15.962,
+      "p95": 38.057,
+      "max": 53.153
     },
     "per_opponent_wdl": {
       "random": [
         10,
-        0,
-        2
+        1,
+        1
       ],
       "greedy": [
-        4,
+        5,
         3,
-        5
+        4
       ],
       "territorial": [
         3,
@@ -1523,9 +1470,9 @@
         6
       ],
       "aggressive": [
-        6,
-        1,
-        5
+        8,
+        2,
+        2
       ],
       "defensive": [
         8,
@@ -1533,13 +1480,13 @@
         3
       ],
       "bomb_focused": [
-        9,
+        10,
         0,
-        3
+        2
       ],
       "challenger_phase6": [
-        5,
-        2,
+        7,
+        0,
         5
       ],
       "challenger_phase9": [
@@ -1548,39 +1495,39 @@
         3
       ],
       "champion_negamax": [
-        8,
+        7,
         1,
-        3
+        4
       ]
     },
     "per_opponent_wr": {
       "random": 83.33,
-      "greedy": 33.33,
+      "greedy": 41.67,
       "territorial": 25.0,
-      "aggressive": 50.0,
+      "aggressive": 66.67,
       "defensive": 66.67,
-      "bomb_focused": 75.0,
-      "challenger_phase6": 41.67,
+      "bomb_focused": 83.33,
+      "challenger_phase6": 58.33,
       "challenger_phase9": 58.33,
-      "champion_negamax": 66.67
+      "champion_negamax": 58.33
     },
     "telemetry": {
-      "total_turns": 2573,
-      "clutch_trigger_turns": 871,
-      "clutch_override_turns": 118,
-      "clutch_override_pct": 4.59,
-      "matches_with_clutch": 64,
+      "total_turns": 2491,
+      "clutch_trigger_turns": 820,
+      "clutch_override_turns": 89,
+      "clutch_override_pct": 3.57,
+      "matches_with_clutch": 57,
       "matches_clutch_won": 36,
       "matches_clutch_drawn": 8,
-      "matches_clutch_lost": 20,
-      "clutch_match_win_rate": 56.25,
-      "post_clutch_survival_rate": 95.31,
-      "opening_override_turns": 77,
-      "strategic_bomb_turns": 53,
+      "matches_clutch_lost": 13,
+      "clutch_match_win_rate": 63.16,
+      "post_clutch_survival_rate": 100.0,
+      "opening_override_turns": 70,
+      "strategic_bomb_turns": 46,
       "phase_counts": {
-        "OPENING": 814,
-        "MIDGAME": 1470,
-        "ENDGAME": 184
+        "OPENING": 816,
+        "MIDGAME": 1406,
+        "ENDGAME": 162
       },
       "successful_clutch_examples": [
         {
@@ -1616,7 +1563,7 @@
           ],
           "champ_act": "MOVE:NW",
           "clutch_act": "BOMB:3",
-          "benefit_delta": 42.76,
+          "benefit_delta": 47.64,
           "terr_before": 16
         },
         {
@@ -1641,24 +1588,6 @@
         {
           "opponent": "random",
           "seed": 1030004,
-          "seat": "A",
-          "winner": "A",
-          "reason": "B_no_moves",
-          "turns": 21,
-          "turn": 7,
-          "category": "TERRAIN_CLEARING_CLUTCH",
-          "triggers": [
-            "TERRAIN_OPENING_BOMB",
-            "SINGLE_MOVE_SWING"
-          ],
-          "champ_act": "MOVE:W",
-          "clutch_act": "MOVE:N",
-          "benefit_delta": 64.72,
-          "terr_before": 2
-        },
-        {
-          "opponent": "random",
-          "seed": 1030004,
           "seat": "B",
           "winner": "B",
           "reason": "A_no_moves",
@@ -1673,82 +1602,46 @@
           "clutch_act": "MOVE:W",
           "benefit_delta": 179.36,
           "terr_before": -1
+        },
+        {
+          "opponent": "random",
+          "seed": 1030006,
+          "seat": "B",
+          "winner": "B",
+          "reason": "A_no_moves",
+          "turns": 21,
+          "turn": 20,
+          "category": "DEFENSIVE_SURVIVAL",
+          "triggers": [
+            "OPPONENT_NEARLY_TRAPPED",
+            "TACTICAL_FORCE",
+            "SIGNIFICANT_TERRITORY_DEFICIT_WITH_LEVER",
+            "SINGLE_MOVE_SWING"
+          ],
+          "champ_act": "MOVE:S",
+          "clutch_act": "MOVE:W",
+          "benefit_delta": 323.32,
+          "terr_before": -35
         }
       ],
       "failed_clutch_examples": [
-        {
-          "opponent": "random",
-          "seed": 1030003,
-          "seat": "A",
-          "winner": "B",
-          "reason": "A_no_moves",
-          "turns": 18,
-          "turn": 14,
-          "category": "TERRAIN_CLEARING_CLUTCH",
-          "triggers": [
-            "TERRAIN_OPENING_BOMB",
-            "SINGLE_MOVE_SWING"
-          ],
-          "champ_act": "MOVE:E",
-          "clutch_act": "MOVE:S",
-          "benefit_delta": 161.01,
-          "terr_before": 12
-        },
-        {
-          "opponent": "greedy",
-          "seed": 1030004,
-          "seat": "A",
-          "winner": "B",
-          "reason": "A_no_moves",
-          "turns": 31,
-          "turn": 6,
-          "category": "OPPONENT_TRAPPING_CLUTCH",
-          "triggers": [
-            "TACTICAL_FORCE",
-            "SINGLE_MOVE_SWING"
-          ],
-          "champ_act": "MOVE:NW",
-          "clutch_act": "MOVE:N",
-          "benefit_delta": 149.4,
-          "terr_before": 11
-        },
         {
           "opponent": "greedy",
           "seed": 1030005,
           "seat": "B",
           "winner": "A",
           "reason": "B_no_moves",
-          "turns": 22,
-          "turn": 20,
-          "category": "OPPONENT_TRAPPING_CLUTCH",
+          "turns": 18,
+          "turn": 15,
+          "category": "EMERGENCY_ESCAPE",
           "triggers": [
             "NEARLY_TRAPPED",
-            "LIMITED_SAFE_MOVES",
-            "ENDGAME_CONTEST",
             "SINGLE_MOVE_SWING"
           ],
-          "champ_act": "MOVE:E",
-          "clutch_act": "BOMB:2",
-          "benefit_delta": 4980.0,
-          "terr_before": -38
-        },
-        {
-          "opponent": "greedy",
-          "seed": 1030006,
-          "seat": "A",
-          "winner": "B",
-          "reason": "A_eliminated_by_blast",
-          "turns": 18,
-          "turn": 8,
-          "category": "TERRAIN_CLEARING_CLUTCH",
-          "triggers": [
-            "TERRAIN_OPENING_BOMB",
-            "SINGLE_MOVE_SWING"
-          ],
-          "champ_act": "MOVE:SE",
-          "clutch_act": "MOVE:SW",
-          "benefit_delta": 48.2,
-          "terr_before": 4
+          "champ_act": "MOVE:N",
+          "clutch_act": "MOVE:NW",
+          "benefit_delta": 332.61,
+          "terr_before": -26
         },
         {
           "opponent": "territorial",
@@ -1767,6 +1660,64 @@
           "clutch_act": "MOVE:S",
           "benefit_delta": 762.12,
           "terr_before": -35
+        },
+        {
+          "opponent": "territorial",
+          "seed": 1030006,
+          "seat": "A",
+          "winner": "B",
+          "reason": "A_no_moves",
+          "turns": 25,
+          "turn": 11,
+          "category": "DEFENSIVE_SURVIVAL",
+          "triggers": [
+            "TACTICAL_FORCE",
+            "SINGLE_MOVE_SWING"
+          ],
+          "champ_act": "MOVE:E",
+          "clutch_act": "MOVE:S",
+          "benefit_delta": 182.65,
+          "terr_before": -14
+        },
+        {
+          "opponent": "territorial",
+          "seed": 1030006,
+          "seat": "B",
+          "winner": "A",
+          "reason": "B_no_moves",
+          "turns": 29,
+          "turn": 25,
+          "category": "EMERGENCY_ESCAPE",
+          "triggers": [
+            "NEARLY_TRAPPED",
+            "SINGLE_MOVE_SWING"
+          ],
+          "champ_act": "MOVE:SE",
+          "clutch_act": "MOVE:SW",
+          "benefit_delta": 43.3,
+          "terr_before": -19
+        },
+        {
+          "opponent": "defensive",
+          "seed": 1030003,
+          "seat": "A",
+          "winner": "B",
+          "reason": "A_no_moves",
+          "turns": 28,
+          "turn": 13,
+          "category": "EMERGENCY_ESCAPE",
+          "triggers": [
+            "NEARLY_TRAPPED",
+            "BOMB_ESCAPE_ROUTE",
+            "LIMITED_SAFE_MOVES",
+            "SIGNIFICANT_TERRITORY_DEFICIT_WITH_LEVER",
+            "ENDGAME_CONTEST",
+            "SINGLE_MOVE_SWING"
+          ],
+          "champ_act": "MOVE:S",
+          "clutch_act": "BOMB:3",
+          "benefit_delta": 327.25,
+          "terr_before": -46
         }
       ]
     }
@@ -1774,39 +1725,39 @@
   "held_out_champion_negamax": {
     "matches": 96,
     "wdl": [
-      53,
-      6,
-      37
+      57,
+      5,
+      34
     ],
-    "overall_wr": 55.21,
-    "decisive_wr": 58.89,
-    "draw_rate": 6.25,
+    "overall_wr": 59.38,
+    "decisive_wr": 62.64,
+    "draw_rate": 5.21,
     "wilson_ci_95": [
-      45.25,
-      64.76
+      49.37,
+      68.65
     ],
     "bootstrap_ci_95": [
-      44.79,
-      64.58
+      48.96,
+      68.75
     ],
     "invalid_actions": 0,
     "timeouts": 0,
     "latency_ms": {
-      "mean": 17.026,
-      "median": 14.632,
-      "p95": 45.144,
-      "max": 54.957
+      "mean": 17.447,
+      "median": 14.607,
+      "p95": 45.282,
+      "max": 71.741
     },
     "per_opponent_wdl": {
       "random": [
-        7,
-        1,
+        8,
+        0,
         4
       ],
       "greedy": [
-        8,
-        1,
-        3
+        10,
+        0,
+        2
       ],
       "territorial": [
         6,
@@ -1814,13 +1765,13 @@
         6
       ],
       "aggressive": [
-        8,
+        9,
         0,
-        4
+        3
       ],
       "defensive": [
-        10,
-        1,
+        11,
+        0,
         1
       ],
       "bomb_focused": [
@@ -1829,28 +1780,28 @@
         5
       ],
       "challenger_phase6": [
-        2,
-        1,
-        9
+        3,
+        3,
+        6
       ],
       "challenger_phase9": [
-        6,
+        4,
         1,
-        5
+        7
       ]
     },
     "per_opponent_wr": {
-      "random": 58.33,
-      "greedy": 66.67,
+      "random": 66.67,
+      "greedy": 83.33,
       "territorial": 50.0,
-      "aggressive": 66.67,
-      "defensive": 83.33,
+      "aggressive": 75.0,
+      "defensive": 91.67,
       "bomb_focused": 50.0,
-      "challenger_phase6": 16.67,
-      "challenger_phase9": 50.0
+      "challenger_phase6": 25.0,
+      "challenger_phase9": 33.33
     },
     "telemetry": {
-      "total_turns": 2154,
+      "total_turns": 2165,
       "clutch_trigger_turns": 0,
       "clutch_override_turns": 0,
       "clutch_override_pct": 0.0,
@@ -1875,21 +1826,21 @@
     "agent_a": "experimental_phase12",
     "agent_b": "champion_negamax",
     "paired_count": 96,
-    "mean_diff_pct": -1.0416666666666667,
-    "std_err_pct": 6.538481177698004,
+    "mean_diff_pct": 1.0416666666666667,
+    "std_err_pct": 6.538481177698002,
     "bootstrap_ci_95": [
-      -13.541666666666668,
-      11.458333333333334
+      -11.458333333333332,
+      13.541666666666666
     ],
-    "a_better_count": 19,
+    "a_better_count": 20,
     "ties_count": 57,
-    "b_better_count": 20,
+    "b_better_count": 19,
     "statistically_significant": false
   },
   "h2h_vs_champion_wdl": [
-    8,
+    7,
     1,
-    3
+    4
   ],
   "terrain_clearing_verification": {
     "obstacle_rule_disabled_by_default": {
