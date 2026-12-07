@@ -1,0 +1,217 @@
+{
+  "champion_name": "champion_negamax",
+  "champion_version": "phase5-v1",
+  "backup_checkpoint": "checkpoints\\champion_phase5_backup.json",
+  "backup_sha256_config": "b9ff157e47cf090f0ac6ac478a8476c36dfab9164a053586c22023c5d98427ee",
+  "backup_file_sha256": "6e85a12a9d29cb6a2ee1eb942fda80c4cbdb8c66ad756c0d383ea001c4d301a7",
+  "config_sha256_computed": "b9ff157e47cf090f0ac6ac478a8476c36dfab9164a053586c22023c5d98427ee",
+  "live_practice_credentials_available": false,
+  "tournament_benchmark": {
+    "integrated_sdk": {
+      "matches": 64,
+      "wdl": [
+        42,
+        4,
+        18
+      ],
+      "overall_wr": 65.62,
+      "decisive_wr": 70.0,
+      "draw_rate": 6.25,
+      "invalid_actions": 0,
+      "timeouts": 0,
+      "wall_ms": {
+        "mean": 21.145,
+        "median": 17.778,
+        "p95": 45.657,
+        "max": 90.378
+      },
+      "cpu_ms": {
+        "mean": 20.735,
+        "median": 15.625,
+        "p95": 46.875,
+        "max": 62.5
+      },
+      "per_opponent_wdl": {
+        "random": [
+          7,
+          0,
+          1
+        ],
+        "greedy": [
+          3,
+          2,
+          3
+        ],
+        "territorial": [
+          5,
+          0,
+          3
+        ],
+        "aggressive": [
+          7,
+          0,
+          1
+        ],
+        "defensive": [
+          6,
+          0,
+          2
+        ],
+        "bomb_focused": [
+          6,
+          2,
+          0
+        ],
+        "challenger_phase6": [
+          4,
+          0,
+          4
+        ],
+        "challenger_phase9": [
+          4,
+          0,
+          4
+        ]
+      },
+      "per_opponent_wr": {
+        "random": 87.5,
+        "greedy": 37.5,
+        "territorial": 62.5,
+        "aggressive": 87.5,
+        "defensive": 75.0,
+        "bomb_focused": 75.0,
+        "challenger_phase6": 50.0,
+        "challenger_phase9": 50.0
+      }
+    },
+    "reference_frozen_champion": {
+      "matches": 64,
+      "wdl": [
+        42,
+        5,
+        17
+      ],
+      "overall_wr": 65.62,
+      "decisive_wr": 71.19,
+      "draw_rate": 7.81,
+      "invalid_actions": 0,
+      "timeouts": 0,
+      "wall_ms": {
+        "mean": 19.593,
+        "median": 17.65,
+        "p95": 45.552,
+        "max": 47.862
+      },
+      "cpu_ms": {
+        "mean": 19.593,
+        "median": 17.65,
+        "p95": 45.552,
+        "max": 47.862
+      },
+      "per_opponent_wdl": {
+        "random": [
+          7,
+          0,
+          1
+        ],
+        "greedy": [
+          2,
+          2,
+          4
+        ],
+        "territorial": [
+          8,
+          0,
+          0
+        ],
+        "aggressive": [
+          7,
+          0,
+          1
+        ],
+        "defensive": [
+          6,
+          0,
+          2
+        ],
+        "bomb_focused": [
+          4,
+          3,
+          1
+        ],
+        "challenger_phase6": [
+          3,
+          0,
+          5
+        ],
+        "challenger_phase9": [
+          5,
+          0,
+          3
+        ]
+      },
+      "per_opponent_wr": {
+        "random": 87.5,
+        "greedy": 25.0,
+        "territorial": 100.0,
+        "aggressive": 87.5,
+        "defensive": 75.0,
+        "bomb_focused": 50.0,
+        "challenger_phase6": 37.5,
+        "challenger_phase9": 62.5
+      }
+    }
+  },
+  "memory_stability": {
+    "matches": 8,
+    "retained_kb_per_match": [
+      80.28,
+      54.45,
+      81.53,
+      105.17,
+      122.0,
+      132.9,
+      101.41,
+      116.92
+    ],
+    "peak_kb": 188.97,
+    "growth_after_warmup_kb": 62.47
+  },
+  "competition_package": {
+    "zip_path": "C:\\Users\\SRAJAN C SHETTY\\OneDrive\\Desktop\\AIAGENT\\dist\\agentwars_champion_phase5.zip",
+    "size_bytes": 92375,
+    "file_count": 28,
+    "included_files": [
+      "play.py",
+      "requirements.txt",
+      "README.md",
+      "checkpoints/champion_phase5_backup.json",
+      "client/__init__.py",
+      "client/board.py",
+      "client/profile.py",
+      "client/runner.py",
+      "client/types.py",
+      "client/viewer.html",
+      "client/viewer.py",
+      "engine/__init__.py",
+      "engine/bitboard.py",
+      "engine/bomb_logic.py",
+      "engine/config.py",
+      "engine/endgame.py",
+      "engine/evaluation.py",
+      "engine/mcts.py",
+      "engine/movegen.py",
+      "engine/negamax.py",
+      "engine/opening.py",
+      "engine/opponent_model.py",
+      "engine/sdk_adapter.py",
+      "engine/search.py",
+      "engine/territory.py",
+      "simulator/__init__.py",
+      "simulator/match_state.py",
+      "simulator/sim.py"
+    ],
+    "zip_sha256": "dc737e8294c091d012e26cd0f9d3576f1b122b5aec2684c90ca54ac25e7b64fb",
+    "extraction_verified": true
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "config": {
+    "name": "challenger_phase9",
+    "version": "phase9-opt",
+    "enable_opening": true,
+    "enable_opponent_model": true,
+    "eval_weights": {
+      "territory": 16.9617,
+      "reachable": 5.3546,
+      "mobility": 11.2001,
+      "two_ply_mobility": 1.9939,
+      "dead_end_penalty": 45.0,
+      "bomb_danger_penalty": 285.4051,
+      "escape_route_bonus": 10.0843,
+      "centre_pickup_bonus": 20.9694,
+      "bomb_hold_bonus": 19.9395,
+      "trap_potential": 37.4942,
+      "opponent_pressure": 4.2461,
+      "survival_margin": 26.2224
+    },
+    "opening": {
+      "max_opening_turn": 5,
+      "terr_mult": 1.0968,
+      "mob_mult": 1.2472,
+      "centre_mult": 0.7604,
+      "pressure_mult": 1.2167,
+      "bias_scale": 0.384,
+      "bias_cap": 12.0
+    },
+    "opponent_model": {
+      "prior_strength": 1.9485,
+      "decay": 0.7924,
+      "temp_base": 0.8885,
+      "exploration_floor": 0.1063,
+      "blend_weight": 0.8873
+    },
+    "search": {
+      "negamax_worst_weight_far": 0.6376,
+      "negamax_screen_depth": 4,
+      "tactical_negamax_depth": 4,
+      "negamax_time_share": 0.3921,
+      "adaptive_cutoff_ms": 30.4303,
+      "mcts_exploration_c": 1.1229,
+      "mcts_rollout_depth": 9,
+      "mcts_sim_multiplier": 2.133,
+      "mcts_max_simulations": 900,
+      "mcts_blend_high": 0.1402,
+      "mcts_blend_low": 0.25
+    }
+  },
+  "params": {
+    "eval.territory": 16.9617,
+    "eval.reachable": 5.3546,
+    "eval.mobility": 11.2001,
+    "eval.two_ply_mobility": 1.9939,
+    "eval.dead_end_penalty": 45.0,
+    "eval.bomb_danger_penalty": 285.4051,
+    "eval.escape_route_bonus": 10.0843,
+    "eval.centre_pickup_bonus": 20.9694,
+    "eval.bomb_hold_bonus": 19.9395,
+    "eval.trap_potential": 37.4942,
+    "eval.opponent_pressure": 4.2461,
+    "eval.survival_margin": 26.2224,
+    "opening.max_opening_turn": 5,
+    "opening.terr_mult": 1.0968,
+    "opening.mob_mult": 1.2472,
+    "opening.centre_mult": 0.7604,
+    "opening.pressure_mult": 1.2167,
+    "opening.bias_scale": 0.384,
+    "opp_model.prior_strength": 1.9485,
+    "opp_model.decay": 0.7924,
+    "opp_model.temp_base": 0.8885,
+    "opp_model.exploration_floor": 0.1063,
+    "opp_model.blend_weight": 0.8873,
+    "search.negamax_worst_weight_far": 0.6376,
+    "search.negamax_screen_depth": 4,
+    "search.tactical_negamax_depth": 4,
+    "search.negamax_time_share": 0.3921,
+    "search.adaptive_cutoff_ms": 30.4303,
+    "search.mcts_exploration_c": 1.1229,
+    "search.mcts_rollout_depth": 9,
+    "search.mcts_sim_multiplier": 2.133,
+    "search.mcts_blend_high": 0.1402
+  },
+  "metadata": {
+    "optimizer_seed": 2029,
+    "candidate_id": "cand_g2_i3",
+    "generation": 2,
+    "val_overall_wr": 66.67
+  }
+}

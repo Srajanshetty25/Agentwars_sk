@@ -1,0 +1,70 @@
+{
+  "agent_name": "champion_negamax",
+  "version": "phase5-v1",
+  "immutable": true,
+  "created_utc": "2026-12-07T07:21:12.601014+00:00",
+  "sha256_config": "b9ff157e47cf090f0ac6ac478a8476c36dfab9164a053586c22023c5d98427ee",
+  "config": {
+    "name": "champion_negamax",
+    "version": "phase5-v1",
+    "enable_opening": false,
+    "enable_opponent_model": false,
+    "eval_weights": {
+      "territory": 10.0,
+      "reachable": 3.5,
+      "mobility": 4.0,
+      "two_ply_mobility": 0.9,
+      "dead_end_penalty": 18.0,
+      "bomb_danger_penalty": 180.0,
+      "escape_route_bonus": 6.0,
+      "centre_pickup_bonus": 14.0,
+      "bomb_hold_bonus": 32.0,
+      "trap_potential": 18.0,
+      "opponent_pressure": 2.0,
+      "survival_margin": 12.0
+    },
+    "opening": {
+      "max_opening_turn": 6,
+      "terr_mult": 1.0,
+      "mob_mult": 1.0,
+      "centre_mult": 1.0,
+      "pressure_mult": 1.0,
+      "bias_scale": 0.45,
+      "bias_cap": 12.0
+    },
+    "opponent_model": {
+      "prior_strength": 3.0,
+      "decay": 0.92,
+      "temp_base": 1.6,
+      "exploration_floor": 0.08,
+      "blend_weight": 1.0
+    },
+    "search": {
+      "negamax_worst_weight_far": 0.55,
+      "negamax_screen_depth": 3,
+      "tactical_negamax_depth": 4,
+      "negamax_time_share": 0.45,
+      "adaptive_cutoff_ms": 110.0,
+      "mcts_exploration_c": 1.25,
+      "mcts_rollout_depth": 8,
+      "mcts_sim_multiplier": 1.6,
+      "mcts_max_simulations": 900,
+      "mcts_blend_high": 0.45,
+      "mcts_blend_low": 0.25
+    }
+  },
+  "metadata": {
+    "source_checkpoint": "optimization\\checkpoints\\champion_phase5_frozen.json",
+    "phase_created": 5,
+    "phases_validated": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "note": "Immutable competition backup of Frozen Phase 5 champion_negamax. Do not overwrite."
+  }
+}

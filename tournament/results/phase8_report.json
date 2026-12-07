@@ -1,0 +1,1147 @@
+{
+  "timestamp_utc": "2026-12-07T06:30:15.717508+00:00",
+  "seeds": [
+    710001,
+    710002,
+    710003,
+    710004,
+    710005
+  ],
+  "total_matches": 360,
+  "failed_matches": 0,
+  "elapsed_seconds": 89.57,
+  "leaderboard": [
+    {
+      "rank": 1,
+      "agent_name": "champion_negamax",
+      "agent_version": "phase5-v1",
+      "matches": 80,
+      "wins": 57,
+      "draws": 3,
+      "losses": 20,
+      "overall_win_rate": 71.25,
+      "decisive_win_rate": 74.03,
+      "points": 174.0,
+      "points_pct": 72.5,
+      "elo": 1674.7,
+      "avg_turns": 21.66,
+      "avg_territory_adv": -0.22,
+      "avg_ms": 19.539,
+      "max_ms": 58.677,
+      "invalid_actions": 0,
+      "timeouts": 0,
+      "score_rate": 73.12,
+      "wilson_ci_low": 60.54,
+      "wilson_ci_high": 80.01,
+      "bootstrap_ci_low": 61.25,
+      "bootstrap_ci_high": 81.25
+    },
+    {
+      "rank": 2,
+      "agent_name": "challenger_phase6",
+      "agent_version": "phase6-v1",
+      "matches": 80,
+      "wins": 54,
+      "draws": 4,
+      "losses": 22,
+      "overall_win_rate": 67.5,
+      "decisive_win_rate": 71.05,
+      "points": 166.0,
+      "points_pct": 69.17,
+      "elo": 1649.7,
+      "avg_turns": 21.86,
+      "avg_territory_adv": -3.42,
+      "avg_ms": 31.544,
+      "max_ms": 61.108,
+      "invalid_actions": 0,
+      "timeouts": 0,
+      "score_rate": 70.0,
+      "wilson_ci_low": 56.64,
+      "wilson_ci_high": 76.76,
+      "bootstrap_ci_low": 56.25,
+      "bootstrap_ci_high": 77.5
+    },
+    {
+      "rank": 3,
+      "agent_name": "territorial",
+      "agent_version": "1.0",
+      "matches": 80,
+      "wins": 54,
+      "draws": 3,
+      "losses": 23,
+      "overall_win_rate": 67.5,
+      "decisive_win_rate": 70.13,
+      "points": 165.0,
+      "points_pct": 68.75,
+      "elo": 1645.6,
+      "avg_turns": 20.12,
+      "avg_territory_adv": -0.41,
+      "avg_ms": 1.088,
+      "max_ms": 14.231,
+      "invalid_actions": 0,
+      "timeouts": 0,
+      "score_rate": 69.38,
+      "wilson_ci_low": 56.64,
+      "wilson_ci_high": 76.76,
+      "bootstrap_ci_low": 56.25,
+      "bootstrap_ci_high": 77.5
+    },
+    {
+      "rank": 4,
+      "agent_name": "experimental_rl",
+      "agent_version": "phase7-v1",
+      "matches": 80,
+      "wins": 44,
+      "draws": 7,
+      "losses": 29,
+      "overall_win_rate": 55.0,
+      "decisive_win_rate": 60.27,
+      "points": 139.0,
+      "points_pct": 57.92,
+      "elo": 1570.6,
+      "avg_turns": 22.79,
+      "avg_territory_adv": -6.05,
+      "avg_ms": 0.555,
+      "max_ms": 28.328,
+      "invalid_actions": 0,
+      "timeouts": 0,
+      "score_rate": 59.38,
+      "wilson_ci_low": 44.12,
+      "wilson_ci_high": 65.42,
+      "bootstrap_ci_low": 43.75,
+      "bootstrap_ci_high": 66.25
+    },
+    {
+      "rank": 5,
+      "agent_name": "greedy",
+      "agent_version": "1.0",
+      "matches": 80,
+      "wins": 44,
+      "draws": 5,
+      "losses": 31,
+      "overall_win_rate": 55.0,
+      "decisive_win_rate": 58.67,
+      "points": 137.0,
+      "points_pct": 57.08,
+      "elo": 1562.1,
+      "avg_turns": 22.75,
+      "avg_territory_adv": -8.21,
+      "avg_ms": 0.47,
+      "max_ms": 10.927,
+      "invalid_actions": 0,
+      "timeouts": 0,
+      "score_rate": 58.13,
+      "wilson_ci_low": 44.12,
+      "wilson_ci_high": 65.42,
+      "bootstrap_ci_low": 43.75,
+      "bootstrap_ci_high": 66.25
+    },
+    {
+      "rank": 6,
+      "agent_name": "bomb_focused",
+      "agent_version": "1.0",
+      "matches": 80,
+      "wins": 27,
+      "draws": 5,
+      "losses": 48,
+      "overall_win_rate": 33.75,
+      "decisive_win_rate": 36.0,
+      "points": 86.0,
+      "points_pct": 35.83,
+      "elo": 1404.8,
+      "avg_turns": 21.73,
+      "avg_territory_adv": -10.81,
+      "avg_ms": 0.181,
+      "max_ms": 9.751,
+      "invalid_actions": 0,
+      "timeouts": 0,
+      "score_rate": 36.88,
+      "wilson_ci_low": 24.35,
+      "wilson_ci_high": 44.64,
+      "bootstrap_ci_low": 23.75,
+      "bootstrap_ci_high": 45.0
+    },
+    {
+      "rank": 7,
+      "agent_name": "aggressive",
+      "agent_version": "1.0",
+      "matches": 80,
+      "wins": 26,
+      "draws": 4,
+      "losses": 50,
+      "overall_win_rate": 32.5,
+      "decisive_win_rate": 34.21,
+      "points": 82.0,
+      "points_pct": 34.17,
+      "elo": 1391.4,
+      "avg_turns": 21.05,
+      "avg_territory_adv": -11.7,
+      "avg_ms": 0.16,
+      "max_ms": 10.271,
+      "invalid_actions": 0,
+      "timeouts": 0,
+      "score_rate": 35.0,
+      "wilson_ci_low": 23.24,
+      "wilson_ci_high": 43.36,
+      "bootstrap_ci_low": 22.5,
+      "bootstrap_ci_high": 43.75
+    },
+    {
+      "rank": 8,
+      "agent_name": "defensive",
+      "agent_version": "1.0",
+      "matches": 80,
+      "wins": 19,
+      "draws": 5,
+      "losses": 56,
+      "overall_win_rate": 23.75,
+      "decisive_win_rate": 25.33,
+      "points": 62.0,
+      "points_pct": 25.83,
+      "elo": 1327.8,
+      "avg_turns": 20.43,
+      "avg_territory_adv": -25.51,
+      "avg_ms": 0.104,
+      "max_ms": 2.621,
+      "invalid_actions": 0,
+      "timeouts": 0,
+      "score_rate": 26.88,
+      "wilson_ci_low": 15.76,
+      "wilson_ci_high": 34.14,
+      "bootstrap_ci_low": 14.97,
+      "bootstrap_ci_high": 33.75
+    },
+    {
+      "rank": 9,
+      "agent_name": "random",
+      "agent_version": "1.0",
+      "matches": 80,
+      "wins": 15,
+      "draws": 4,
+      "losses": 61,
+      "overall_win_rate": 18.75,
+      "decisive_win_rate": 19.74,
+      "points": 49.0,
+      "points_pct": 20.42,
+      "elo": 1273.4,
+      "avg_turns": 19.39,
+      "avg_territory_adv": -23.09,
+      "avg_ms": 0.088,
+      "max_ms": 0.382,
+      "invalid_actions": 0,
+      "timeouts": 0,
+      "score_rate": 21.25,
+      "wilson_ci_low": 11.71,
+      "wilson_ci_high": 28.66,
+      "bootstrap_ci_low": 11.22,
+      "bootstrap_ci_high": 28.75
+    }
+  ],
+  "agent_stats": {
+    "random": {
+      "name": "random",
+      "version": "1.0",
+      "matches": 80,
+      "wins": 15,
+      "draws": 4,
+      "losses": 61,
+      "overall_win_rate": 18.75,
+      "decisive_win_rate": 19.736842105263158,
+      "strict_win_rate": 18.75,
+      "draw_rate": 5.0,
+      "loss_rate": 76.25,
+      "points": 49.0,
+      "points_pct": 20.416666666666668,
+      "wilson_ci_95": [
+        11.705207812728379,
+        28.65852570380757
+      ],
+      "bootstrap_ci_95": [
+        11.218750000000002,
+        28.75
+      ],
+      "elo": 1273.3601073367233,
+      "avg_turns": 19.3875,
+      "avg_territory_adv": -23.090158188780585,
+      "avg_ms": 0.08838907987853264,
+      "max_ms": 0.382099999114871,
+      "timeouts": 0,
+      "invalid_actions": 0,
+      "score_rate": 21.25
+    },
+    "greedy": {
+      "name": "greedy",
+      "version": "1.0",
+      "matches": 80,
+      "wins": 44,
+      "draws": 5,
+      "losses": 31,
+      "overall_win_rate": 55.00000000000001,
+      "decisive_win_rate": 58.666666666666664,
+      "strict_win_rate": 55.00000000000001,
+      "draw_rate": 6.25,
+      "loss_rate": 38.75,
+      "points": 137.0,
+      "points_pct": 57.08333333333333,
+      "wilson_ci_95": [
+        44.11931301173402,
+        65.42248962562024
+      ],
+      "bootstrap_ci_95": [
+        43.75,
+        66.25
+      ],
+      "elo": 1562.0582919013966,
+      "avg_turns": 22.75,
+      "avg_territory_adv": -8.207539018161714,
+      "avg_ms": 0.46961922511877463,
+      "max_ms": 10.926999999355758,
+      "timeouts": 0,
+      "invalid_actions": 0,
+      "score_rate": 58.12500000000001
+    },
+    "aggressive": {
+      "name": "aggressive",
+      "version": "1.0",
+      "matches": 80,
+      "wins": 26,
+      "draws": 4,
+      "losses": 50,
+      "overall_win_rate": 32.5,
+      "decisive_win_rate": 34.21052631578947,
+      "strict_win_rate": 32.5,
+      "draw_rate": 5.0,
+      "loss_rate": 62.5,
+      "points": 82.0,
+      "points_pct": 34.166666666666664,
+      "wilson_ci_95": [
+        23.24401249422747,
+        43.35967827503266
+      ],
+      "bootstrap_ci_95": [
+        22.5,
+        43.75
+      ],
+      "elo": 1391.393610353597,
+      "avg_turns": 21.05,
+      "avg_territory_adv": -11.704061478628935,
+      "avg_ms": 0.16028627465892673,
+      "max_ms": 10.271099999954458,
+      "timeouts": 0,
+      "invalid_actions": 0,
+      "score_rate": 35.0
+    },
+    "defensive": {
+      "name": "defensive",
+      "version": "1.0",
+      "matches": 80,
+      "wins": 19,
+      "draws": 5,
+      "losses": 56,
+      "overall_win_rate": 23.75,
+      "decisive_win_rate": 25.333333333333336,
+      "strict_win_rate": 23.75,
+      "draw_rate": 6.25,
+      "loss_rate": 70.0,
+      "points": 62.0,
+      "points_pct": 25.833333333333336,
+      "wilson_ci_95": [
+        15.764551183088749,
+        34.14098497080144
+      ],
+      "bootstrap_ci_95": [
+        14.968750000000002,
+        33.75
+      ],
+      "elo": 1327.8303181794295,
+      "avg_turns": 20.425,
+      "avg_territory_adv": -25.505879396449522,
+      "avg_ms": 0.10357318863769185,
+      "max_ms": 2.6211000003968365,
+      "timeouts": 0,
+      "invalid_actions": 0,
+      "score_rate": 26.875
+    },
+    "bomb_focused": {
+      "name": "bomb_focused",
+      "version": "1.0",
+      "matches": 80,
+      "wins": 27,
+      "draws": 5,
+      "losses": 48,
+      "overall_win_rate": 33.75,
+      "decisive_win_rate": 36.0,
+      "strict_win_rate": 33.75,
+      "draw_rate": 6.25,
+      "loss_rate": 60.0,
+      "points": 86.0,
+      "points_pct": 35.833333333333336,
+      "wilson_ci_95": [
+        24.34545981222198,
+        44.64368161637671
+      ],
+      "bootstrap_ci_95": [
+        23.75,
+        45.0
+      ],
+      "elo": 1404.8370740620946,
+      "avg_turns": 21.725,
+      "avg_territory_adv": -10.81120915852138,
+      "avg_ms": 0.1809427130119911,
+      "max_ms": 9.751300000061747,
+      "timeouts": 0,
+      "invalid_actions": 0,
+      "score_rate": 36.875
+    },
+    "territorial": {
+      "name": "territorial",
+      "version": "1.0",
+      "matches": 80,
+      "wins": 54,
+      "draws": 3,
+      "losses": 23,
+      "overall_win_rate": 67.5,
+      "decisive_win_rate": 70.12987012987013,
+      "strict_win_rate": 67.5,
+      "draw_rate": 3.75,
+      "loss_rate": 28.749999999999996,
+      "points": 165.0,
+      "points_pct": 68.75,
+      "wilson_ci_95": [
+        56.64032172496734,
+        76.75598750577254
+      ],
+      "bootstrap_ci_95": [
+        56.25,
+        77.5
+      ],
+      "elo": 1645.5529985530188,
+      "avg_turns": 20.125,
+      "avg_territory_adv": -0.4139453232819523,
+      "avg_ms": 1.0876385431046873,
+      "max_ms": 14.231199998903321,
+      "timeouts": 0,
+      "invalid_actions": 0,
+      "score_rate": 69.375
+    },
+    "champion_negamax": {
+      "name": "champion_negamax",
+      "version": "phase5-v1",
+      "matches": 80,
+      "wins": 57,
+      "draws": 3,
+      "losses": 20,
+      "overall_win_rate": 71.25,
+      "decisive_win_rate": 74.02597402597402,
+      "strict_win_rate": 71.25,
+      "draw_rate": 3.75,
+      "loss_rate": 25.0,
+      "points": 174.0,
+      "points_pct": 72.5,
+      "wilson_ci_95": [
+        60.53944721715182,
+        80.01321399160373
+      ],
+      "bootstrap_ci_95": [
+        61.25,
+        81.25
+      ],
+      "elo": 1674.6613305211797,
+      "avg_turns": 21.6625,
+      "avg_territory_adv": -0.2164913318513011,
+      "avg_ms": 19.539042946225706,
+      "max_ms": 58.67680000119435,
+      "timeouts": 0,
+      "invalid_actions": 0,
+      "score_rate": 73.125
+    },
+    "challenger_phase6": {
+      "name": "challenger_phase6",
+      "version": "phase6-v1",
+      "matches": 80,
+      "wins": 54,
+      "draws": 4,
+      "losses": 22,
+      "overall_win_rate": 67.5,
+      "decisive_win_rate": 71.05263157894737,
+      "strict_win_rate": 67.5,
+      "draw_rate": 5.0,
+      "loss_rate": 27.500000000000004,
+      "points": 166.0,
+      "points_pct": 69.16666666666667,
+      "wilson_ci_95": [
+        56.64032172496734,
+        76.75598750577254
+      ],
+      "bootstrap_ci_95": [
+        56.25,
+        77.5
+      ],
+      "elo": 1649.6992983351695,
+      "avg_turns": 21.8625,
+      "avg_territory_adv": -3.421656018667639,
+      "avg_ms": 31.54350653653094,
+      "max_ms": 61.10830000034184,
+      "timeouts": 0,
+      "invalid_actions": 0,
+      "score_rate": 70.0
+    },
+    "experimental_rl": {
+      "name": "experimental_rl",
+      "version": "phase7-v1",
+      "matches": 80,
+      "wins": 44,
+      "draws": 7,
+      "losses": 29,
+      "overall_win_rate": 55.00000000000001,
+      "decisive_win_rate": 60.273972602739725,
+      "strict_win_rate": 55.00000000000001,
+      "draw_rate": 8.75,
+      "loss_rate": 36.25,
+      "points": 139.0,
+      "points_pct": 57.91666666666667,
+      "wilson_ci_95": [
+        44.11931301173402,
+        65.42248962562024
+      ],
+      "bootstrap_ci_95": [
+        43.75,
+        66.25
+      ],
+      "elo": 1570.6069707573904,
+      "avg_turns": 22.7875,
+      "avg_territory_adv": -6.04510559732299,
+      "avg_ms": 0.5545180173151273,
+      "max_ms": 28.3276999998634,
+      "timeouts": 0,
+      "invalid_actions": 0,
+      "score_rate": 59.375
+    }
+  },
+  "pairwise_wdl": {
+    "random__vs__greedy": [
+      0,
+      0,
+      10
+    ],
+    "random__vs__aggressive": [
+      3,
+      0,
+      7
+    ],
+    "random__vs__defensive": [
+      3,
+      3,
+      4
+    ],
+    "random__vs__bomb_focused": [
+      4,
+      1,
+      5
+    ],
+    "random__vs__territorial": [
+      1,
+      0,
+      9
+    ],
+    "random__vs__champion_negamax": [
+      0,
+      0,
+      10
+    ],
+    "random__vs__challenger_phase6": [
+      2,
+      0,
+      8
+    ],
+    "random__vs__experimental_rl": [
+      2,
+      0,
+      8
+    ],
+    "greedy__vs__random": [
+      10,
+      0,
+      0
+    ],
+    "greedy__vs__aggressive": [
+      7,
+      0,
+      3
+    ],
+    "greedy__vs__defensive": [
+      7,
+      1,
+      2
+    ],
+    "greedy__vs__bomb_focused": [
+      6,
+      1,
+      3
+    ],
+    "greedy__vs__territorial": [
+      3,
+      2,
+      5
+    ],
+    "greedy__vs__champion_negamax": [
+      5,
+      0,
+      5
+    ],
+    "greedy__vs__challenger_phase6": [
+      2,
+      0,
+      8
+    ],
+    "greedy__vs__experimental_rl": [
+      4,
+      1,
+      5
+    ],
+    "aggressive__vs__random": [
+      7,
+      0,
+      3
+    ],
+    "aggressive__vs__greedy": [
+      3,
+      0,
+      7
+    ],
+    "aggressive__vs__defensive": [
+      4,
+      1,
+      5
+    ],
+    "aggressive__vs__bomb_focused": [
+      4,
+      1,
+      5
+    ],
+    "aggressive__vs__territorial": [
+      3,
+      0,
+      7
+    ],
+    "aggressive__vs__champion_negamax": [
+      3,
+      0,
+      7
+    ],
+    "aggressive__vs__challenger_phase6": [
+      1,
+      0,
+      9
+    ],
+    "aggressive__vs__experimental_rl": [
+      1,
+      2,
+      7
+    ],
+    "defensive__vs__random": [
+      4,
+      3,
+      3
+    ],
+    "defensive__vs__greedy": [
+      2,
+      1,
+      7
+    ],
+    "defensive__vs__aggressive": [
+      5,
+      1,
+      4
+    ],
+    "defensive__vs__bomb_focused": [
+      4,
+      0,
+      6
+    ],
+    "defensive__vs__territorial": [
+      1,
+      0,
+      9
+    ],
+    "defensive__vs__champion_negamax": [
+      1,
+      0,
+      9
+    ],
+    "defensive__vs__challenger_phase6": [
+      2,
+      0,
+      8
+    ],
+    "defensive__vs__experimental_rl": [
+      0,
+      0,
+      10
+    ],
+    "bomb_focused__vs__random": [
+      5,
+      1,
+      4
+    ],
+    "bomb_focused__vs__greedy": [
+      3,
+      1,
+      6
+    ],
+    "bomb_focused__vs__aggressive": [
+      5,
+      1,
+      4
+    ],
+    "bomb_focused__vs__defensive": [
+      6,
+      0,
+      4
+    ],
+    "bomb_focused__vs__territorial": [
+      2,
+      0,
+      8
+    ],
+    "bomb_focused__vs__champion_negamax": [
+      1,
+      0,
+      9
+    ],
+    "bomb_focused__vs__challenger_phase6": [
+      2,
+      1,
+      7
+    ],
+    "bomb_focused__vs__experimental_rl": [
+      3,
+      1,
+      6
+    ],
+    "territorial__vs__random": [
+      9,
+      0,
+      1
+    ],
+    "territorial__vs__greedy": [
+      5,
+      2,
+      3
+    ],
+    "territorial__vs__aggressive": [
+      7,
+      0,
+      3
+    ],
+    "territorial__vs__defensive": [
+      9,
+      0,
+      1
+    ],
+    "territorial__vs__bomb_focused": [
+      8,
+      0,
+      2
+    ],
+    "territorial__vs__champion_negamax": [
+      4,
+      0,
+      6
+    ],
+    "territorial__vs__challenger_phase6": [
+      6,
+      0,
+      4
+    ],
+    "territorial__vs__experimental_rl": [
+      6,
+      1,
+      3
+    ],
+    "champion_negamax__vs__random": [
+      10,
+      0,
+      0
+    ],
+    "champion_negamax__vs__greedy": [
+      5,
+      0,
+      5
+    ],
+    "champion_negamax__vs__aggressive": [
+      7,
+      0,
+      3
+    ],
+    "champion_negamax__vs__defensive": [
+      9,
+      0,
+      1
+    ],
+    "champion_negamax__vs__bomb_focused": [
+      9,
+      0,
+      1
+    ],
+    "champion_negamax__vs__territorial": [
+      6,
+      0,
+      4
+    ],
+    "champion_negamax__vs__challenger_phase6": [
+      4,
+      2,
+      4
+    ],
+    "champion_negamax__vs__experimental_rl": [
+      7,
+      1,
+      2
+    ],
+    "challenger_phase6__vs__random": [
+      8,
+      0,
+      2
+    ],
+    "challenger_phase6__vs__greedy": [
+      8,
+      0,
+      2
+    ],
+    "challenger_phase6__vs__aggressive": [
+      9,
+      0,
+      1
+    ],
+    "challenger_phase6__vs__defensive": [
+      8,
+      0,
+      2
+    ],
+    "challenger_phase6__vs__bomb_focused": [
+      7,
+      1,
+      2
+    ],
+    "challenger_phase6__vs__territorial": [
+      4,
+      0,
+      6
+    ],
+    "challenger_phase6__vs__champion_negamax": [
+      4,
+      2,
+      4
+    ],
+    "challenger_phase6__vs__experimental_rl": [
+      6,
+      1,
+      3
+    ],
+    "experimental_rl__vs__random": [
+      8,
+      0,
+      2
+    ],
+    "experimental_rl__vs__greedy": [
+      5,
+      1,
+      4
+    ],
+    "experimental_rl__vs__aggressive": [
+      7,
+      2,
+      1
+    ],
+    "experimental_rl__vs__defensive": [
+      10,
+      0,
+      0
+    ],
+    "experimental_rl__vs__bomb_focused": [
+      6,
+      1,
+      3
+    ],
+    "experimental_rl__vs__territorial": [
+      3,
+      1,
+      6
+    ],
+    "experimental_rl__vs__champion_negamax": [
+      2,
+      1,
+      7
+    ],
+    "experimental_rl__vs__challenger_phase6": [
+      3,
+      1,
+      6
+    ]
+  },
+  "seed_win_rates": {
+    "710001": {
+      "random": 6.25,
+      "greedy": 53.125,
+      "aggressive": 40.625,
+      "defensive": 40.625,
+      "bomb_focused": 28.125,
+      "territorial": 93.75,
+      "champion_negamax": 71.875,
+      "challenger_phase6": 68.75,
+      "experimental_rl": 46.875
+    },
+    "710002": {
+      "random": 9.375,
+      "greedy": 65.625,
+      "aggressive": 25.0,
+      "defensive": 28.125,
+      "bomb_focused": 40.625,
+      "territorial": 56.25,
+      "champion_negamax": 87.5,
+      "challenger_phase6": 65.625,
+      "experimental_rl": 71.875
+    },
+    "710003": {
+      "random": 37.5,
+      "greedy": 53.125,
+      "aggressive": 43.75,
+      "defensive": 25.0,
+      "bomb_focused": 40.625,
+      "territorial": 65.625,
+      "champion_negamax": 62.5,
+      "challenger_phase6": 53.125,
+      "experimental_rl": 68.75
+    },
+    "710004": {
+      "random": 25.0,
+      "greedy": 59.375,
+      "aggressive": 21.875,
+      "defensive": 21.875,
+      "bomb_focused": 40.625,
+      "territorial": 78.125,
+      "champion_negamax": 81.25,
+      "challenger_phase6": 68.75,
+      "experimental_rl": 53.125
+    },
+    "710005": {
+      "random": 28.125,
+      "greedy": 59.375,
+      "aggressive": 43.75,
+      "defensive": 18.75,
+      "bomb_focused": 34.375,
+      "territorial": 53.125,
+      "champion_negamax": 62.5,
+      "challenger_phase6": 93.75,
+      "experimental_rl": 56.25
+    }
+  },
+  "champion_vs_challenger_paired": {
+    "agent_a": "challenger_phase6",
+    "agent_b": "champion_negamax",
+    "paired_count": 70,
+    "mean_diff_pct": -3.5714285714285716,
+    "std_err_pct": 6.696730496989182,
+    "bootstrap_ci_95": [
+      -15.714285714285714,
+      8.571428571428571
+    ],
+    "a_better_count": 10,
+    "ties_count": 46,
+    "b_better_count": 14,
+    "statistically_significant": false
+  },
+  "promotion_decision": {
+    "approved": false,
+    "champion_name": "champion_negamax",
+    "challenger_name": "challenger_phase6",
+    "champion_version": "phase5-v1",
+    "challenger_version": "phase6-v1",
+    "reasons": [
+      "Overall win-rate gain -3.12% is below threshold +2.0% (Challenger 70.0% vs Champion 73.1%)",
+      "Paired comparison not statistically significant (mean diff -3.57%, 95% CI [-15.71%, +8.57%], n=70)",
+      "Unacceptable regression vs territorial (40.0% < 45%)"
+    ],
+    "warnings": [
+      "Regression vs random: Challenger 80.0% vs Champion 100.0%",
+      "Regression vs territorial: Challenger 40.0% vs Champion 60.0%"
+    ]
+  },
+  "profiling": {
+    "champion": {
+      "summary": {
+        "sample_count": 6,
+        "mean_ms": 56.55499999981354,
+        "median_ms": 10.597599999528029,
+        "p95_ms": 233.66300000088813,
+        "p99_ms": 233.66300000088813,
+        "max_ms": 233.66300000088813,
+        "timeout_count": 0,
+        "timeout_rate_pct": 0.0
+      },
+      "scenarios": [
+        {
+          "scenario": "active_bomb",
+          "agent_name": "champion_negamax",
+          "mode": "NEGAMAX_d4",
+          "chosen_action": "MOVE:NE",
+          "total_ms": 0.5662999992637197,
+          "tracker_ms": 0.06539999958476983,
+          "opponent_model_ms": 0.09969999882741831,
+          "evaluation_ms": 0.08689999958733097,
+          "search_ms": 0.31239999952958897,
+          "timed_out": false
+        },
+        {
+          "scenario": "restricted_movement",
+          "agent_name": "champion_negamax",
+          "mode": "NEGAMAX_d0",
+          "chosen_action": "MOVE:N",
+          "total_ms": 0.2736999995249789,
+          "tracker_ms": 0.04720000106317457,
+          "opponent_model_ms": 0.06810000013501849,
+          "evaluation_ms": 0.13690000014321413,
+          "search_ms": 0.019899998733308166,
+          "timed_out": false
+        },
+        {
+          "scenario": "close_opponent",
+          "agent_name": "champion_negamax",
+          "mode": "NEGAMAX_d4",
+          "chosen_action": "MOVE:E",
+          "total_ms": 233.66300000088813,
+          "tracker_ms": 0.04839999928663019,
+          "opponent_model_ms": 0.07659999937459361,
+          "evaluation_ms": 0.08170000000973232,
+          "search_ms": 233.4541000000172,
+          "timed_out": false
+        },
+        {
+          "scenario": "hidden_opponent",
+          "agent_name": "champion_negamax",
+          "mode": "NEGAMAX_d4",
+          "chosen_action": "MOVE:SE",
+          "total_ms": 83.92129999992903,
+          "tracker_ms": 0.051700000767596066,
+          "opponent_model_ms": 0.07709999954386149,
+          "evaluation_ms": 0.07440000081260223,
+          "search_ms": 83.71590000024298,
+          "timed_out": false
+        },
+        {
+          "scenario": "small_endgame",
+          "agent_name": "champion_negamax",
+          "mode": "NEGAMAX_d4",
+          "chosen_action": "MOVE:E",
+          "total_ms": 0.2767999994830461,
+          "tracker_ms": 0.056400000175926834,
+          "opponent_model_ms": 0.07650000043213367,
+          "evaluation_ms": 0.06779999966965988,
+          "search_ms": 0.0746000005165115,
+          "timed_out": false
+        },
+        {
+          "scenario": "multiple_bomb_traps",
+          "agent_name": "champion_negamax",
+          "mode": "NEGAMAX_d4",
+          "chosen_action": "MOVE:N",
+          "total_ms": 20.62889999979234,
+          "tracker_ms": 0.04439999975147657,
+          "opponent_model_ms": 0.037099998735357076,
+          "evaluation_ms": 0.07219999861263204,
+          "search_ms": 20.47330000095826,
+          "timed_out": false
+        }
+      ]
+    },
+    "challenger": {
+      "summary": {
+        "sample_count": 6,
+        "mean_ms": 140.08131666711657,
+        "median_ms": 12.436349999916274,
+        "p95_ms": 586.9872000002943,
+        "p99_ms": 586.9872000002943,
+        "max_ms": 586.9872000002943,
+        "timeout_count": 0,
+        "timeout_rate_pct": 0.0
+      },
+      "scenarios": [
+        {
+          "scenario": "active_bomb",
+          "agent_name": "challenger_phase6",
+          "mode": "TACTICAL_NEGAMAX",
+          "chosen_action": "MOVE:NE",
+          "total_ms": 0.6909000003361143,
+          "tracker_ms": 0.05340000097930897,
+          "opponent_model_ms": 0.08309999975608662,
+          "evaluation_ms": 0.07300000106624793,
+          "search_ms": 0.48009999954956584,
+          "timed_out": false
+        },
+        {
+          "scenario": "restricted_movement",
+          "agent_name": "challenger_phase6",
+          "mode": "NO_LEGAL_MOVES",
+          "chosen_action": "MOVE:N",
+          "total_ms": 0.17280000065511558,
+          "tracker_ms": 0.045700000555370934,
+          "opponent_model_ms": 0.062200000684242696,
+          "evaluation_ms": 0.056599999879836105,
+          "search_ms": 0.0073999999585794285,
+          "timed_out": false
+        },
+        {
+          "scenario": "close_opponent",
+          "agent_name": "challenger_phase6",
+          "mode": "TACTICAL_NEGAMAX",
+          "chosen_action": "MOVE:E",
+          "total_ms": 228.1293000014557,
+          "tracker_ms": 0.03870000000461005,
+          "opponent_model_ms": 0.05109999983687885,
+          "evaluation_ms": 0.06199999916134402,
+          "search_ms": 227.97629999877245,
+          "timed_out": false
+        },
+        {
+          "scenario": "hidden_opponent",
+          "agent_name": "challenger_phase6",
+          "mode": "HYBRID_NEGAMAX_MCTS",
+          "chosen_action": "MOVE:SE",
+          "total_ms": 586.9872000002943,
+          "tracker_ms": 0.045700000555370934,
+          "opponent_model_ms": 0.07329999971261714,
+          "evaluation_ms": 0.07209999967017211,
+          "search_ms": 586.7947999995522,
+          "timed_out": false
+        },
+        {
+          "scenario": "small_endgame",
+          "agent_name": "challenger_phase6",
+          "mode": "FORCED_MOVE",
+          "chosen_action": "MOVE:E",
+          "total_ms": 0.32590000046184286,
+          "tracker_ms": 0.08789999992586672,
+          "opponent_model_ms": 0.112900001113303,
+          "evaluation_ms": 0.10680000013962854,
+          "search_ms": 0.016599999071331695,
+          "timed_out": false
+        },
+        {
+          "scenario": "multiple_bomb_traps",
+          "agent_name": "challenger_phase6",
+          "mode": "TACTICAL_NEGAMAX",
+          "chosen_action": "MOVE:N",
+          "total_ms": 24.181799999496434,
+          "tracker_ms": 0.07759999971312936,
+          "opponent_model_ms": 0.09529999988444615,
+          "evaluation_ms": 0.11580000136746094,
+          "search_ms": 23.891200000434765,
+          "timed_out": false
+        }
+      ]
+    }
+  },
+  "warnings": [],
+  "stats_formula_version": 2
+}

@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "seed": 2026,
+  "train_matches": 45,
+  "feature_names": [
+    "bias",
+    "territory_adv",
+    "reachable_diff",
+    "mobility_1",
+    "mobility_2",
+    "dead_end_risk",
+    "blast_danger",
+    "escape_margin",
+    "centre_access",
+    "pickup_grab",
+    "holding_bomb",
+    "bomb_trap_prob",
+    "bomb_terr_gain",
+    "collision_risk",
+    "opp_pressure",
+    "opening_phase_mob",
+    "opp_style_agg_guard",
+    "opp_style_def_centre"
+  ],
+  "weights": [
+    -2.3478468260403953,
+    2.774202295134109,
+    2.776390388000904,
+    0.568756262466277,
+    -0.1047766386185498,
+    -1.7474294054192818,
+    -5.991866520923844,
+    -0.8314285093090149,
+    -0.2692996454336624,
+    1.2700792187532117,
+    0.4529951792626779,
+    3.493265480689368,
+    1.3629225646604934,
+    -1.2906632505632154,
+    -0.3015785691695765,
+    0.1634667979273775,
+    -0.01639749625470819,
+    0.1405845976444958
+  ],
+  "training_config": {
+    "seed": 2026,
+    "epochs": 4,
+    "matches_per_opponent_per_epoch": 5,
+    "val_matches_per_opponent": 4,
+    "learning_rate": 0.02,
+    "gamma": 0.96,
+    "l2_reg": 0.0001,
+    "epsilon_start": 0.25,
+    "epsilon_end": 0.05,
+    "budget_ms": 30.0,
+    "destroy_obstacles": false
+  },
+  "reward_config": {
+    "win_reward": 10.0,
+    "loss_reward": -10.0,
+    "draw_reward": 0.0,
+    "opp_elim_bonus": 1.5,
+    "self_elim_penalty": -2.0,
+    "invalid_action_penalty": -3.0,
+    "territory_delta_weight": 0.03,
+    "territory_delta_clip": 0.45,
+    "mobility_delta_weight": 0.02,
+    "escape_bonus_weight": 0.02,
+    "pickup_collect_bonus": 0.35,
+    "bomb_trap_bonus": 0.6,
+    "unsafe_bomb_penalty": -1.25,
+    "dead_end_entry_penalty": -0.25,
+    "survival_step_bonus": 0.0
+  },
+  "eval_results": {
+    "overall_win_rate": 42.86,
+    "wins": 10,
+    "draws": 4,
+    "losses": 14,
+    "matches": 28,
+    "per_opponent": {
+      "random": {
+        "wins": 2,
+        "draws": 2,
+        "losses": 0,
+        "win_rate": 75.0,
+        "avg_turns": 27.5,
+        "avg_ms": 0.686
+      },
+      "greedy": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 3,
+        "win_rate": 25.0,
+        "avg_turns": 19.75,
+        "avg_ms": 0.425
+      },
+      "aggressive": {
+        "wins": 2,
+        "draws": 0,
+        "losses": 2,
+        "win_rate": 50.0,
+        "avg_turns": 18.5,
+        "avg_ms": 0.572
+      },
+      "defensive": {
+        "wins": 3,
+        "draws": 1,
+        "losses": 0,
+        "win_rate": 87.5,
+        "avg_turns": 22.25,
+        "avg_ms": 0.511
+      },
+      "bomb_focused": {
+        "wins": 1,
+        "draws": 1,
+        "losses": 2,
+        "win_rate": 37.5,
+        "avg_turns": 22.5,
+        "avg_ms": 0.38
+      },
+      "territorial": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 3,
+        "win_rate": 25.0,
+        "avg_turns": 23.25,
+        "avg_ms": 0.42
+      },
+      "champion_negamax": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 4,
+        "win_rate": 0.0,
+        "avg_turns": 23.0,
+        "avg_ms": 0.557
+      }
+    }
+  }
+}

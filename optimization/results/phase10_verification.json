@@ -1,0 +1,160 @@
+{
+  "champion_verified": true,
+  "champion_config": {
+    "name": "champion_negamax",
+    "version": "phase5-v1",
+    "enable_opening": false,
+    "enable_opponent_model": false,
+    "eval_weights": {
+      "territory": 10.0,
+      "reachable": 3.5,
+      "mobility": 4.0,
+      "two_ply_mobility": 0.9,
+      "dead_end_penalty": 18.0,
+      "bomb_danger_penalty": 180.0,
+      "escape_route_bonus": 6.0,
+      "centre_pickup_bonus": 14.0,
+      "bomb_hold_bonus": 32.0,
+      "trap_potential": 18.0,
+      "opponent_pressure": 2.0,
+      "survival_margin": 12.0
+    },
+    "opening": {
+      "max_opening_turn": 6,
+      "terr_mult": 1.0,
+      "mob_mult": 1.0,
+      "centre_mult": 1.0,
+      "pressure_mult": 1.0,
+      "bias_scale": 0.45,
+      "bias_cap": 12.0
+    },
+    "opponent_model": {
+      "prior_strength": 3.0,
+      "decay": 0.92,
+      "temp_base": 1.6,
+      "exploration_floor": 0.08,
+      "blend_weight": 1.0
+    },
+    "search": {
+      "negamax_worst_weight_far": 0.55,
+      "negamax_screen_depth": 3,
+      "tactical_negamax_depth": 4,
+      "negamax_time_share": 0.45,
+      "adaptive_cutoff_ms": 110.0,
+      "mcts_exploration_c": 1.25,
+      "mcts_rollout_depth": 8,
+      "mcts_sim_multiplier": 1.6,
+      "mcts_max_simulations": 900,
+      "mcts_blend_high": 0.45,
+      "mcts_blend_low": 0.25
+    }
+  },
+  "live_credentials_present": false,
+  "integrated_sdk_local": {
+    "matches": 48,
+    "wdl": [
+      38,
+      2,
+      8
+    ],
+    "overall_wr": 79.17,
+    "decisive_wr": 82.61,
+    "invalid_actions": 0,
+    "fallbacks": 0,
+    "bombs_placed": 7,
+    "peak_mem_kb": 351.8,
+    "wall_ms": {
+      "mean": 21.734,
+      "median": 19.496,
+      "p95": 45.58,
+      "p99": 46.154,
+      "max": 48.243,
+      "timeouts": 0
+    },
+    "cpu_ms": {
+      "mean": 21.349,
+      "median": 15.625,
+      "p95": 46.875,
+      "p99": 46.875,
+      "max": 46.875
+    },
+    "per_opponent_wdl": {
+      "greedy": [
+        7,
+        0,
+        1
+      ],
+      "territorial": [
+        1,
+        2,
+        5
+      ],
+      "aggressive": [
+        8,
+        0,
+        0
+      ],
+      "defensive": [
+        7,
+        0,
+        1
+      ],
+      "bomb_focused": [
+        7,
+        0,
+        1
+      ],
+      "random": [
+        8,
+        0,
+        0
+      ]
+    }
+  },
+  "reference_frozen_champion": {
+    "matches": 48,
+    "wdl": [
+      37,
+      2,
+      9
+    ],
+    "overall_wr": 77.08,
+    "decisive_wr": 80.43,
+    "avg_ms": 27.139,
+    "max_ms": 53.764,
+    "timeouts": 0,
+    "invalid_actions": 0,
+    "per_opponent_wdl": {
+      "greedy": [
+        7,
+        1,
+        0
+      ],
+      "territorial": [
+        3,
+        0,
+        5
+      ],
+      "aggressive": [
+        6,
+        1,
+        1
+      ],
+      "defensive": [
+        7,
+        0,
+        1
+      ],
+      "bomb_focused": [
+        7,
+        0,
+        1
+      ],
+      "random": [
+        7,
+        0,
+        1
+      ]
+    }
+  }
+}
